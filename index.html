@@ -1,0 +1,1479 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂mv免费mv在线观看完整版_高清MV在线播放_华语流行MV合集</title>
+<meta name="description" content="天堂mv免费mv在线观看完整版聚合华语流行、欧美热单与日韩MV高清播放，提供新歌MV首发、经典MV回顾、专辑概念影像解析与每周MV热度榜单，适合喜欢边听歌边看画面的乐迷。">
+<meta name="keywords" content="高清MV播放,华语流行MV,新歌MV首发,欧美热单MV,日韩MV合集">
+<style>
+:root{
+  --bg:#0d0f16;
+  --bg-soft:#12151f;
+  --panel:#171b28;
+  --panel-2:#1d2231;
+  --line:#262c3d;
+  --line-soft:#1f2433;
+  --text:#e8ebf4;
+  --text-2:#a9b1c7;
+  --text-3:#7a839c;
+  --brand:#ff5b7f;
+  --brand-2:#ffb457;
+  --accent:#5ad1e6;
+  --ok:#5fd0a0;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --header-h:60px;
+  --bar-h:38px;
+  --maxw:1340px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- 吸顶公告条 + 页头 ---------- */
+.sticky-top{
+  position:sticky;top:0;z-index:60;
+}
+.notice-bar{
+  height:var(--bar-h);
+  background:linear-gradient(90deg,#2a1226,#3a1a2b 40%,#241226);
+  border-bottom:1px solid #3a2436;
+  display:flex;align-items:center;
+  font-size:12.5px;color:#ffd9e2;
+  overflow:hidden;
+}
+.notice-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:10px;width:100%;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.notice-tag{
+  background:var(--brand);color:#fff;font-size:11px;font-weight:700;
+  padding:1px 7px;border-radius:20px;flex:0 0 auto;letter-spacing:.5px;
+}
+.notice-inner a{color:#ffe6ec;text-decoration:underline;text-underline-offset:3px;flex:0 0 auto}
+.notice-inner a:hover{color:#fff}
+
+.site-header{
+  height:var(--header-h);
+  background:rgba(13,15,22,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  height:100%;display:flex;align-items:center;gap:22px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;
+  box-shadow:0 4px 14px rgba(255,91,127,.35);
+}
+.logo-mark svg{width:19px;height:19px}
+.logo-text{font-size:16px;font-weight:800;letter-spacing:.3px;white-space:nowrap}
+.logo-text span{color:var(--brand)}
+.main-nav{display:flex;align-items:center;gap:2px;flex:1 1 auto;min-width:0;overflow:hidden}
+.main-nav a{
+  font-size:13.5px;color:var(--text-2);padding:7px 11px;border-radius:8px;
+  white-space:nowrap;transition:.18s;
+}
+.main-nav a:hover{color:var(--text);background:var(--panel-2)}
+.header-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;background:var(--panel);border:1px solid var(--line);
+  color:var(--text);border-radius:20px;padding:7px 34px 7px 14px;font-size:13px;
+  transition:.2s;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box input:focus{width:210px;border-color:var(--brand);outline:none}
+.search-box button{
+  position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;border:0;background:transparent;
+  color:var(--text-3);cursor:pointer;display:grid;place-items:center;
+}
+.search-box button:hover{color:var(--brand)}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-2);
+  font-size:13px;padding:7px 14px;border-radius:20px;cursor:pointer;transition:.2s;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.menu-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);
+  width:36px;height:36px;border-radius:9px;cursor:pointer;font-size:16px;
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 78% -10%,rgba(255,91,127,.22),transparent 65%),
+    radial-gradient(700px 380px at 12% 110%,rgba(90,209,230,.14),transparent 60%),
+    linear-gradient(180deg,#11131d,#0d0f16);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:54px 20px 58px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;color:#ffc0cd;background:rgba(255,91,127,.12);
+  border:1px solid rgba(255,91,127,.3);padding:4px 12px;border-radius:20px;margin-bottom:18px;
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
+.hero h1{
+  font-size:clamp(28px,4.2vw,46px);letter-spacing:-.5px;
+  background:linear-gradient(100deg,#fff 20%,#ffc6d3 60%,#ffb457);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:16px;
+}
+.hero-desc{color:var(--text-2);font-size:15.5px;max-width:540px;margin-bottom:24px}
+.hero-desc strong{color:var(--text);font-weight:600}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(120deg,var(--brand),#ff7a5c);
+  color:#fff;font-weight:600;font-size:14.5px;padding:11px 22px;border-radius:24px;
+  border:0;cursor:pointer;box-shadow:0 8px 22px rgba(255,91,127,.28);transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(255,91,127,.4)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);color:var(--text-2);font-size:14.5px;
+  padding:11px 22px;border-radius:24px;transition:.2s;background:rgba(255,255,255,.02);
+}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:21px;color:var(--text);font-weight:800}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+
+/* 首屏视觉 */
+.hero-visual{position:relative;aspect-ratio:1/.92;min-height:300px}
+.vinyl{
+  position:absolute;inset:0;margin:auto;width:82%;aspect-ratio:1;
+  border-radius:50%;
+  background:
+    repeating-radial-gradient(circle at 50% 50%,#1c2130 0 3px,#151a26 3px 6px);
+  border:1px solid #2a3247;
+  box-shadow:inset 0 0 60px rgba(0,0,0,.8),0 20px 50px rgba(0,0,0,.5);
+  animation:spin 26s linear infinite;
+}
+.vinyl::after{
+  content:"";position:absolute;inset:34%;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#ff8fa8,#c93a5c 55%,#7a1f3a);
+  box-shadow:0 0 30px rgba(255,91,127,.5);
+}
+.vinyl::before{
+  content:"";position:absolute;inset:47.5%;border-radius:50%;background:#0d0f16;z-index:2;
+  border:1px solid #333a4d;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.vinyl{animation:none}}
+.now-playing{
+  position:absolute;left:-6px;bottom:6px;z-index:3;
+  background:rgba(23,27,40,.92);border:1px solid var(--line);
+  border-radius:12px;padding:10px 14px;backdrop-filter:blur(8px);
+  box-shadow:var(--shadow);max-width:230px;
+}
+.now-playing small{font-size:11px;color:var(--brand-2);letter-spacing:1px;display:block}
+.now-playing b{font-size:13.5px;display:block;margin-top:2px}
+.now-playing em{font-size:11.5px;color:var(--text-3);font-style:normal}
+.eq{position:absolute;right:4px;top:10px;display:flex;gap:3px;align-items:flex-end;height:44px;z-index:3}
+.eq i{width:4px;background:linear-gradient(180deg,var(--brand-2),var(--brand));border-radius:2px;animation:eqb 1.1s ease-in-out infinite alternate}
+.eq i:nth-child(1){height:40%;animation-delay:0s}
+.eq i:nth-child(2){height:80%;animation-delay:.18s}
+.eq i:nth-child(3){height:55%;animation-delay:.36s}
+.eq i:nth-child(4){height:95%;animation-delay:.12s}
+.eq i:nth-child(5){height:35%;animation-delay:.28s}
+@keyframes eqb{to{transform:scaleY(.45)}}
+
+/* ---------- 布局 ---------- */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 276px;
+  gap:30px;
+  padding:34px 0 20px;
+  align-items:start;
+}
+section[id]{scroll-margin-top:calc(var(--bar-h) + var(--header-h) + 16px)}
+
+/* 左频道栏 */
+.channel-col{position:sticky;top:calc(var(--bar-h) + var(--header-h) + 16px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+.panel-head{
+  padding:12px 15px;border-bottom:1px solid var(--line-soft);
+  font-size:13px;font-weight:700;color:var(--text-2);letter-spacing:.6px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.channel-list{padding:8px}
+.channel-list a{
+  display:flex;align-items:center;gap:9px;
+  padding:8px 10px;border-radius:8px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.channel-list a:hover{background:var(--panel-2);color:var(--text)}
+.channel-list a::before{
+  content:"";width:5px;height:5px;border-radius:50%;background:var(--line);flex:0 0 auto;transition:.16s;
+}
+.channel-list a:hover::before{background:var(--brand)}
+.channel-list .count{margin-left:auto;font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.side-note{padding:13px 15px;font-size:12.5px;color:var(--text-3);line-height:1.7;border-top:1px solid var(--line-soft)}
+.side-note b{color:var(--brand-2);font-weight:600}
+
+/* 主内容 */
+.main-col{min-width:0}
+.section{margin-bottom:46px}
+.section-head{margin-bottom:18px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.section-head h2{
+  font-size:21px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px;
+}
+.section-head h2::before{
+  content:"";width:4px;height:20px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));flex:0 0 auto;
+}
+.section-head .sub{font-size:12.5px;color:var(--text-3);margin-top:4px}
+.section-head .more{font-size:12.5px;color:var(--accent);white-space:nowrap}
+.section-head .more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview-box{
+  background:linear-gradient(160deg,rgba(255,91,127,.07),rgba(90,209,230,.04));
+  border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+}
+.overview-box p{color:var(--text-2);font-size:14.5px;line-height:1.85}
+.overview-box p:last-child{margin-bottom:0}
+.overview-box strong{color:var(--text);font-weight:600}
+.overview-box em{color:var(--brand-2);font-style:normal;font-weight:600}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mv-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.22s;
+}
+.mv-card:hover{transform:translateY(-3px);border-color:#3a4258;box-shadow:var(--shadow)}
+.mv-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0b0d14}
+.mv-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.mv-card:hover .mv-thumb img{transform:scale(1.05)}
+.mv-dur{
+  position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.72);
+  font-size:11px;padding:1px 7px;border-radius:5px;color:#e6e9f2;font-variant-numeric:tabular-nums;
+}
+.mv-badge{
+  position:absolute;left:8px;top:8px;font-size:10.5px;font-weight:700;
+  padding:2px 8px;border-radius:20px;background:var(--brand);color:#fff;letter-spacing:.4px;
+}
+.mv-badge.hot{background:linear-gradient(120deg,#ff6a3d,#ff9a3d)}
+.mv-badge.new{background:var(--accent);color:#06272d}
+.mv-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1 1 auto}
+.mv-title{font-size:14.5px;font-weight:700;margin-bottom:3px;line-height:1.45}
+.mv-artist{font-size:12px;color:var(--text-3);margin-bottom:8px}
+.mv-desc{font-size:12.8px;color:var(--text-2);line-height:1.66;margin-bottom:11px;flex:1 1 auto}
+.mv-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{
+  font-size:11px;color:var(--text-2);background:var(--panel-2);
+  border:1px solid var(--line-soft);padding:1px 8px;border-radius:20px;
+}
+.tag.brand{color:#ffc0cd;background:rgba(255,91,127,.12);border-color:rgba(255,91,127,.28)}
+.mv-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:9px;
+}
+.mv-meta .score{color:var(--brand-2);font-weight:700;font-variant-numeric:tabular-nums}
+.mv-meta .plays{display:flex;align-items:center;gap:4px}
+
+/* 更新动态 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-item{
+  display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:12px 16px;border-bottom:1px solid var(--line-soft);transition:.16s;
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:var(--panel-2)}
+.up-time{font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums;line-height:1.4}
+.up-time b{display:block;color:var(--brand-2);font-size:12.5px;font-weight:700}
+.up-main b{font-size:13.8px;font-weight:600;display:block;margin-bottom:1px}
+.up-main span{font-size:12.5px;color:var(--text-2);display:block;line-height:1.55}
+.up-tag{font-size:11px;color:var(--accent);border:1px solid rgba(90,209,230,.3);background:rgba(90,209,230,.08);padding:1px 8px;border-radius:20px;white-space:nowrap}
+
+/* 分类 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 14px 13px;transition:.2s;
+}
+.cat-item:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-item b{display:block;font-size:14px;margin-bottom:3px}
+.cat-item span{font-size:11.8px;color:var(--text-3);line-height:1.5;display:block}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.deep h3{
+  font-size:16.5px;margin:24px 0 10px;color:var(--text);
+  padding-left:11px;border-left:3px solid var(--brand);
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{color:var(--text-2);font-size:14.3px;line-height:1.88}
+.deep strong{color:var(--text);font-weight:600}
+.deep ul{margin:6px 0 14px;padding-left:0}
+.deep ul li{
+  position:relative;padding-left:18px;color:var(--text-2);font-size:14.2px;line-height:1.85;margin-bottom:5px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:2px;
+  background:var(--brand-2);opacity:.75;
+}
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.cmp-cell{background:var(--panel-2);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:13px 14px}
+.cmp-cell b{display:block;font-size:13.5px;margin-bottom:5px;color:var(--brand-2)}
+.cmp-cell span{font-size:12.5px;color:var(--text-2);line-height:1.68;display:block}
+
+/* 指南步骤 */
+.steps{counter-reset:st;display:grid;gap:12px}
+.step{
+  counter-increment:st;position:relative;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 18px 15px 58px;
+}
+.step::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:16px;top:14px;
+  font-size:16px;font-weight:800;color:transparent;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;
+  font-variant-numeric:tabular-nums;
+}
+.step b{display:block;font-size:14px;margin-bottom:3px}
+.step span{font-size:13px;color:var(--text-2);line-height:1.72;display:block}
+
+/* FAQ */
+.faq-list{display:grid;gap:10px}
+.faq-list details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;transition:.18s;
+}
+.faq-list details[open]{border-color:#3a4258;background:var(--panel-2)}
+.faq-list summary{
+  cursor:pointer;padding:14px 18px;font-size:14px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:10px;position:relative;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";margin-left:auto;font-size:17px;color:var(--brand);font-weight:400;transition:.2s;
+}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list summary:hover{color:var(--brand-2)}
+.faq-body{padding:0 18px 15px;font-size:13.4px;color:var(--text-2);line-height:1.8;border-top:1px solid var(--line-soft);padding-top:12px;margin-top:2px}
+.faq-body b{color:var(--text);font-weight:600}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;
+}
+.cm-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;
+}
+.cm-name{font-size:13px;font-weight:600}
+.cm-time{font-size:11px;color:var(--text-3);margin-left:auto;font-variant-numeric:tabular-nums}
+.cm-text{font-size:13px;color:var(--text-2);line-height:1.72}
+.cm-text b{color:var(--brand-2);font-weight:600}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.news-item{
+  display:grid;grid-template-columns:104px minmax(0,1fr);gap:13px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:11px;transition:.18s;
+}
+.news-item:hover{border-color:#3a4258;background:var(--panel-2)}
+.news-item img{width:104px;height:78px;object-fit:cover;border-radius:7px}
+.news-body b{font-size:13.8px;display:block;line-height:1.45;margin-bottom:4px}
+.news-body span{font-size:12.3px;color:var(--text-2);line-height:1.6;display:block}
+.news-date{font-size:11px;color:var(--text-3);margin-top:5px;display:block}
+
+/* 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  font-size:13px;color:var(--text-2);background:var(--panel);
+  border:1px solid var(--line);padding:6px 14px;border-radius:20px;transition:.18s;
+}
+.tag-index a:hover{border-color:var(--brand);color:var(--brand);background:rgba(255,91,127,.07)}
+.tag-index a em{font-style:normal;color:var(--text-3);font-size:11px;margin-left:5px}
+
+/* 榜单 */
+.rank-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-item{
+  display:flex;align-items:center;gap:13px;padding:11px 16px;
+  border-bottom:1px solid var(--line-soft);transition:.16s;
+}
+.rank-item:last-child{border-bottom:0}
+.rank-item:hover{background:var(--panel-2)}
+.rk{
+  width:22px;height:22px;border-radius:6px;display:grid;place-items:center;
+  font-size:12px;font-weight:800;color:var(--text-3);background:var(--panel-2);flex:0 0 auto;
+  font-variant-numeric:tabular-nums;
+}
+.rk.top1{background:linear-gradient(140deg,#ff5b7f,#ff9a3d);color:#fff}
+.rk.top2{background:linear-gradient(140deg,#5ad1e6,#5fd0a0);color:#06272d}
+.rk.top3{background:linear-gradient(140deg,#ffb457,#ff7a5c);color:#3a1a0f}
+.rank-main{min-width:0;flex:1 1 auto}
+.rank-main b{font-size:13.6px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-main span{font-size:11.8px;color:var(--text-3)}
+.rank-heat{font-size:12px;color:var(--brand-2);font-weight:700;font-variant-numeric:tabular-nums;flex:0 0 auto}
+.spark{display:flex;gap:2px;align-items:flex-end;height:18px;flex:0 0 auto}
+.spark i{width:3px;border-radius:1px;background:rgba(255,91,127,.5)}
+
+/* 右辅助栏 */
+.aside-col{display:grid;gap:20px;position:sticky;top:calc(var(--bar-h) + var(--header-h) + 16px)}
+.aside-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.aside-head{
+  padding:12px 15px;border-bottom:1px solid var(--line-soft);
+  font-size:13px;font-weight:700;color:var(--text-2);display:flex;align-items:center;gap:7px;
+}
+.aside-head::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand)}
+.hot-list{padding:6px 8px 10px}
+.hot-item{display:flex;gap:10px;align-items:flex-start;padding:7px 7px;border-radius:7px;transition:.16s}
+.hot-item:hover{background:var(--panel-2)}
+.hot-idx{font-size:12px;font-weight:800;color:var(--text-3);width:16px;flex:0 0 auto;font-variant-numeric:tabular-nums;line-height:1.6}
+.hot-item:nth-child(-n+3) .hot-idx{color:var(--brand)}
+.hot-txt b{font-size:12.8px;display:block;line-height:1.5}
+.hot-txt span{font-size:11.3px;color:var(--text-3)}
+.aside-body{padding:13px 15px;font-size:12.6px;color:var(--text-2);line-height:1.75}
+.aside-body strong{color:var(--text)}
+.mini-tags{display:flex;flex-wrap:wrap;gap:6px;padding:0 15px 14px}
+.mini-tags a{font-size:11.5px;color:var(--text-2);background:var(--panel-2);border:1px solid var(--line-soft);padding:2px 9px;border-radius:20px}
+.mini-tags a:hover{color:var(--brand);border-color:var(--brand)}
+
+/* 空结果 */
+.empty-tip{
+  display:none;padding:18px;text-align:center;color:var(--text-3);
+  background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius-sm);font-size:13.5px;
+}
+.empty-tip.show{display:block}
+.hidden{display:none !important}
+
+/* 页尾 */
+.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);margin-top:30px}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:42px 20px 26px}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:32px;margin-bottom:32px}
+.footer-brand .logo{margin-bottom:12px}
+.footer-brand p{font-size:13px;color:var(--text-3);line-height:1.8;max-width:300px}
+.footer-col h4{font-size:13px;color:var(--text-2);margin-bottom:11px;letter-spacing:.5px}
+.footer-col a{display:block;font-size:12.8px;color:var(--text-3);padding:3px 0;transition:.16s}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{
+  border-top:1px solid var(--line-soft);padding-top:18px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-3);line-height:1.7;
+}
+.footer-bottom .disc{max-width:640px}
+
+/* 响应式 */
+@media(max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 250px;gap:24px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 280px;gap:24px}
+  .channel-col{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:36px;padding:44px 20px 46px}
+  .hero-visual{max-width:420px;margin:0 auto;width:100%}
+  .main-nav{display:none}
+  .menu-toggle{display:grid;place-items:center}
+  .main-nav.open{
+    display:flex;position:absolute;left:12px;right:12px;top:calc(var(--header-h) + var(--bar-h) + 6px);
+    background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:10px;flex-direction:column;align-items:stretch;gap:2px;box-shadow:var(--shadow);z-index:80;
+  }
+  .main-nav.open a{padding:10px 12px}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){
+  .compare{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px){
+  :root{--header-h:56px}
+  .layout{grid-template-columns:minmax(0,1fr);gap:0}
+  .aside-col{position:static;margin-top:34px}
+  .header-inner{gap:12px;padding:0 14px}
+  .logo-text{font-size:14.5px}
+  .search-box input{width:120px;padding:6px 30px 6px 12px;font-size:12.5px}
+  .search-box input:focus{width:140px}
+  .btn-ghost{display:none}
+  .container{padding:0 14px}
+  .hero-inner{padding:34px 14px 38px}
+  .hero h1{font-size:27px}
+  .hero-desc{font-size:14px}
+  .hero-stats{gap:20px}
+  .card-grid{grid-template-columns:1fr}
+  .deep{padding:20px 17px}
+  .update-item{grid-template-columns:64px minmax(0,1fr);gap:10px;padding:11px 13px}
+  .up-tag{display:none}
+  .footer-top{grid-template-columns:1fr}
+  .footer-inner{padding:32px 14px 22px}
+  .section-head h2{font-size:18.5px}
+  .overview-box{padding:17px 16px}
+  .news-item{grid-template-columns:88px minmax(0,1fr)}
+  .news-item img{width:88px;height:68px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar">
+    <div class="notice-inner">
+      <span class="notice-tag">今日更新</span>
+      <span>11 月 25 日新增 18 支MV：林澈《候鸟南飞》官方版上线、SUNSET6《霓虹倒影》舞蹈版首播、《长街旧梦》电影原声MV解禁</span>
+      <a href="/#latest">查看全部 →</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="/#top" aria-label="天堂mv免费mv在线观看完整版 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 6.5v11l9-5.5-9-5.5Z" fill="#fff"/><circle cx="6" cy="12" r="2.4" stroke="#fff" stroke-width="1.6"/></svg>
+        </span>
+        <span class="logo-text">天堂<span>mv</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="/#overview">频道总览</a>
+        <a href="/#picks">精选MV</a>
+        <a href="/#latest">最新更新</a>
+        <a href="/#category">分类</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">观看指南</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#rank">热度榜</a>
+      </nav>
+      <div class="header-actions">
+        <div class="search-box">
+          <label for="siteSearch" class="hidden">搜索MV</label>
+          <input id="siteSearch" type="search" placeholder="搜MV / 歌手 / 专辑" autocomplete="off">
+          <button type="button" id="searchBtn" aria-label="搜索">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <button class="btn-ghost" type="button" id="randomBtn">随机一支</button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow"><i></i>华语 · 欧美 · 日韩 三线同步更新</span>
+        <h1 id="heroTitle">天堂mv免费mv在线观看完整版</h1>
+        <p class="hero-desc">
+          收录 <strong>4,200+ 支完整版MV</strong>，覆盖华语流行、欧美热单与日韩舞曲三大主线。每支MV标注导演、专辑出处与画面版本，官方版、舞蹈版、剧情版一眼分清，按新歌首发、经典回看、概念影像解析三条路径自由进入。
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="/#latest">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg>
+            看今日新上MV
+          </a>
+          <a class="btn-outline" href="/#picks">编辑精选 12 支</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4,200+</strong><span>完整版MV存量</span></div>
+          <div><strong>18</strong><span>今日新增</span></div>
+          <div><strong>11 月 25 日</strong><span>最近更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="vinyl"></div>
+        <div class="eq"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="now-playing">
+          <small>NOW PLAYING</small>
+          <b>林澈《候鸟南飞》</b>
+          <em>官方版 · 4:12 · 今日首发</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="layout">
+
+      <!-- 左频道栏 -->
+      <aside class="channel-col" aria-label="频道导航">
+        <div class="panel">
+          <div class="panel-head">MV 频道<span style="font-size:11px;color:var(--text-3)">10 个</span></div>
+          <nav class="channel-list">
+            <a href="/#category">华语流行MV<span class="count">1,420</span></a>
+            <a href="/#category">欧美热单MV<span class="count">860</span></a>
+            <a href="/#category">日韩舞曲MV<span class="count">740</span></a>
+            <a href="/#category">电影原声MV<span class="count">310</span></a>
+            <a href="/#category">独立民谣MV<span class="count">290</span></a>
+            <a href="/#category">说唱MV<span class="count">380</span></a>
+            <a href="/#category">乐队现场MV<span class="count">210</span></a>
+            <a href="/#category">动画主题MV<span class="count">260</span></a>
+            <a href="/#picks">官方版 / 舞蹈版</a>
+            <a href="/#deep">概念影像解析</a>
+          </nav>
+          <div class="side-note">
+            全部条目按 <b>上线时间</b> 排序，标注画面版本与时长，不区分会员等级，均可完整观看。
+          </div>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <!-- 概览 -->
+        <section class="section" id="overview">
+          <div class="section-head">
+            <div>
+              <h2>MV 领域概览</h2>
+              <div class="sub">这个内容类型包含哪些方向，当前有什么值得看</div>
+            </div>
+          </div>
+          <div class="overview-box">
+            <p>
+              MV（Music Video）是把一首歌的听觉结构翻译成画面的短片，长约 3 到 6 分钟，通常分成几个可辨识的方向。<strong>官方版</strong>是歌手与唱片公司主推的正式影像，多数承担叙事或形象塑造的功能；<strong>舞蹈版</strong>把镜头交给编舞和队形，适合看动作编排；<strong>剧情版</strong>往往与官方版共用一首歌但另拍一条故事线；<strong>现场版</strong>记录演唱会或录音室 live，语气更松弛；<strong>歌词版</strong>则以文字与动态排版为主，制作成本低、上线快。
+            </p>
+            <p>
+              当前值得关注的三条线：一是华语流行在 <em>2026 年秋季档</em> 集中释放专辑概念影像，单支MV预算普遍上抬，像《长街旧梦》这类电影原声MV直接借用了正片的场景与摄影班底；二是欧美热单的 <strong>视觉先行</strong> 策略更加明显，单曲还没正式发行，先放出一支 40 秒的预告影像吊住注意力；三是日韩舞曲MV的 <em>舞蹈版</em> 与 <em>练习室版</em> 分开发布已成常规，同一首歌经常出现三到四个画面版本。
+            </p>
+            <p>
+              判断一支MV值不值得投入时间，看三点：导演是否有稳定的影像语言、画面版本是否与歌曲本身的气质匹配、以及这支MV是「服务歌曲」还是「自成作品」。前者看完更懂歌，后者即使脱离歌曲也能单独成立。天堂mv免费mv在线观看完整版把这三个维度写进每支条目的标注里，方便你在点开之前就做一次筛选。
+            </p>
+          </div>
+        </section>
+
+        <!-- 精选推荐 -->
+        <section class="section" id="picks">
+          <div class="section-head">
+            <div>
+              <h2>精选 MV 推荐</h2>
+              <div class="sub">12 支近期值得完整看完的画面作品</div>
+            </div>
+            <a class="more" href="/#latest">按更新时间浏览 →</a>
+          </div>
+          <div class="card-grid" id="pickGrid">
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/houniao-nanfei01/400/300" width="400" height="300" loading="lazy" alt="林澈《候鸟南飞》官方版MV画面">
+                <span class="mv-badge new">今日首发</span>
+                <span class="mv-dur">4:12</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">林澈《候鸟南飞》官方版</h3>
+                <div class="mv-artist">林澈 · 收录于专辑《南风过境》</div>
+                <p class="mv-desc">整支MV在福建沿海的盐场取景，长镜头跟着主角走过退潮后的滩涂，副歌处切到候鸟群飞的航拍。画面克制，没有一句对白，靠环境声和脚步推进情绪。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">华语流行</span><span class="tag">叙事影像</span></div>
+                <div class="mv-meta"><span class="score">9.1 分</span><span class="plays">播放 12.6 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/nihong-daoying02/400/300" width="400" height="300" loading="lazy" alt="SUNSET6《霓虹倒影》舞蹈版MV画面">
+                <span class="mv-badge hot">热度上升</span>
+                <span class="mv-dur">3:28</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">SUNSET6《霓虹倒影》舞蹈版</h3>
+                <div class="mv-artist">SUNSET6 · 单曲</div>
+                <p class="mv-desc">一镜到底的仓库舞蹈版，六人队形在镜面地板上完成四次换位。后半段加入了慢速回放，能看清副歌落点的手部细节，是目前这首歌三个版本里编舞展示最完整的一支。</p>
+                <div class="mv-tags"><span class="tag brand">舞蹈版</span><span class="tag">日韩舞曲</span><span class="tag">一镜到底</span></div>
+                <div class="mv-meta"><span class="score">8.8 分</span><span class="plays">播放 9.4 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/changjie-jiuMeng03/400/300" width="400" height="300" loading="lazy" alt="《长街旧梦》电影原声MV剧照">
+                <span class="mv-badge">电影原声</span>
+                <span class="mv-dur">5:06</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">《长街旧梦》电影原声MV</h3>
+                <div class="mv-artist">苏晚棠 · 电影《长街旧梦》主题曲</div>
+                <p class="mv-desc">直接沿用正片摄影班底，雨夜长街的调度与电影完全一致。MV 结尾用了正片被剪掉的一段两分钟长镜头，是这部片子在院线版里看不到的部分。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">电影原声</span><span class="tag">剧情版</span></div>
+                <div class="mv-meta"><span class="score">9.3 分</span><span class="plays">播放 21.8 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/glass-ocean04/400/300" width="400" height="300" loading="lazy" alt="Ivy Moore《Glass Ocean》官方MV画面">
+                <span class="mv-badge hot">欧美热单</span>
+                <span class="mv-dur">3:54</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">Ivy Moore《Glass Ocean》官方版</h3>
+                <div class="mv-artist">Ivy Moore · 单曲</div>
+                <p class="mv-desc">全片在水下摄影棚完成，歌手与一群透明水母同框。制作团队用慢速升降机拍出近乎失重的运镜，是今年欧美流行里视觉完成度最高的一支之一。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">欧美热单</span><span class="tag">水下摄影</span></div>
+                <div class="mv-meta"><span class="score">8.9 分</span><span class="plays">播放 15.2 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/qingchen-liwu05/400/300" width="400" height="300" loading="lazy" alt="陈屿《清晨礼物》独立民谣MV画面">
+                <span class="mv-badge">独立制作</span>
+                <span class="mv-dur">4:38</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">陈屿《清晨礼物》官方版</h3>
+                <div class="mv-artist">陈屿 · 专辑《三十七度》</div>
+                <p class="mv-desc">整支MV只用一台手持机在自家厨房拍完，煮咖啡、切水果、擦桌子，把一首民谣拍成了生活纪录。成本极低，但因为镜头和歌词咬得很紧，反而成了专辑里传得最广的一支。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">独立民谣</span><span class="tag">生活纪录</span></div>
+                <div class="mv-meta"><span class="score">8.5 分</span><span class="plays">播放 6.1 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/yehang-chuan06/400/300" width="400" height="300" loading="lazy" alt="北纬二十二《夜航船》乐队现场MV画面">
+                <span class="mv-badge">现场版</span>
+                <span class="mv-dur">6:22</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">北纬二十二《夜航船》现场版</h3>
+                <div class="mv-artist">北纬二十二 · 录音室 live</div>
+                <p class="mv-desc">在厦门一间旧仓库录的同步收音现场，六个人围成一圈演奏，镜头不切，只在最后一段副歌推近吉他手。比录音室版本慢了 8 秒，情绪反而更满。</p>
+                <div class="mv-tags"><span class="tag brand">现场版</span><span class="tag">乐队现场</span><span class="tag">同步收音</span></div>
+                <div class="mv-meta"><span class="score">9.0 分</span><span class="plays">播放 4.7 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/heiye-paobu07/400/300" width="400" height="300" loading="lazy" alt="K.O.Z《黑夜跑酷》说唱MV画面">
+                <span class="mv-badge">说唱</span>
+                <span class="mv-dur">3:16</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">K.O.Z《黑夜跑酷》官方版</h3>
+                <div class="mv-artist">K.O.Z · EP《无照明区》</div>
+                <p class="mv-desc">在重庆的立体交通里拍的一段连续跑动，从天桥到地下通道再到轻轨站台，全程跟拍不剪。节奏点和脚步落点几乎完全对齐，是今年说唱MV里少见的运动设计。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">说唱</span><span class="tag">跟拍长镜头</span></div>
+                <div class="mv-meta"><span class="score">8.7 分</span><span class="plays">播放 11.3 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/xinghai-tonghua08/400/300" width="400" height="300" loading="lazy" alt="动画电影《星海童话》主题MV画面">
+                <span class="mv-badge">动画主题</span>
+                <span class="mv-dur">4:04</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">《星海童话》动画主题MV</h3>
+                <div class="mv-artist">叶知秋 · 动画电影主题曲</div>
+                <p class="mv-desc">手绘与三维混合的动画段落，讲的是片中没出现过的支线故事。作曲上把主题旋律拆成两段，前半段用钢琴，后半段换成弦乐，和画面的色彩变化同步。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">动画主题</span><span class="tag">手绘动画</span></div>
+                <div class="mv-meta"><span class="score">8.6 分</span><span class="plays">播放 8.2 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/cixing-shaonv09/400/300" width="400" height="300" loading="lazy" alt="Aurora Lin《磁性少女》歌词版MV画面">
+                <span class="mv-badge">歌词版</span>
+                <span class="mv-dur">3:02</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">Aurora Lin《磁性少女》歌词版</h3>
+                <div class="mv-artist">Aurora Lin · 单曲</div>
+                <p class="mv-desc">纯排版驱动的歌词影像，字体随节拍变形，副歌处整屏翻转。制作周期只有两周，但因为字体设计做得细，反而比正式官方版更早出圈。</p>
+                <div class="mv-tags"><span class="tag brand">歌词版</span><span class="tag">华语流行</span><span class="tag">动态排版</span></div>
+                <div class="mv-meta"><span class="score">8.3 分</span><span class="plays">播放 5.9 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/wuyan-de-hai10/400/300" width="400" height="300" loading="lazy" alt="海雾乐队《无言的还》剧情版MV画面">
+                <span class="mv-badge">剧情版</span>
+                <span class="mv-dur">5:41</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">海雾乐队《无言的还》剧情版</h3>
+                <div class="mv-artist">海雾乐队 · 专辑《潮汐表》</div>
+                <p class="mv-desc">一条与官方版完全不同的故事线，讲一对兄妹在渔村等待出海未归的父亲。全片几乎无对白，靠环境音和字卡推进，结尾的处理比官方版更直接。</p>
+                <div class="mv-tags"><span class="tag brand">剧情版</span><span class="tag">独立民谣</span><span class="tag">短叙事</span></div>
+                <div class="mv-meta"><span class="score">8.9 分</span><span class="plays">播放 3.8 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/jijie-bianhao11/400/300" width="400" height="300" loading="lazy" alt="MINA《季节编号》日韩舞曲MV画面">
+                <span class="mv-badge hot">热播</span>
+                <span class="mv-dur">3:34</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">MINA《季节编号》官方版</h3>
+                <div class="mv-artist">MINA · 迷你专辑《四季刻度》</div>
+                <p class="mv-desc">四套场景对应四个季节，同一个舞蹈动作在不同布景里重复出现。色彩从冷到暖再到冷，配合编曲的循环结构，是今年日韩舞曲里概念执行最完整的一支。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">日韩舞曲</span><span class="tag">概念影像</span></div>
+                <div class="mv-meta"><span class="score">9.2 分</span><span class="plays">播放 18.7 万</span></div>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-thumb">
+                <img src="https://picsum.photos/seed/xiawu-siDian12/400/300" width="400" height="300" loading="lazy" alt="周予安《下午四点》官方版MV画面">
+                <span class="mv-badge">编辑推荐</span>
+                <span class="mv-dur">4:20</span>
+              </div>
+              <div class="mv-body">
+                <h3 class="mv-title">周予安《下午四点》官方版</h3>
+                <div class="mv-artist">周予安 · 专辑《慢速生活》</div>
+                <p class="mv-desc">全片只在一个老式理发店里拍，镜头固定，人物进进出出。导演刻意保留了墙上时钟走动的声音，把一个下午的时间感拍得非常具体。</p>
+                <div class="mv-tags"><span class="tag brand">官方版</span><span class="tag">华语流行</span><span class="tag">单场景</span></div>
+                <div class="mv-meta"><span class="score">8.8 分</span><span class="plays">播放 7.4 万</span></div>
+              </div>
+            </article>
+
+          </div>
+          <div class="empty-tip" id="emptyTip">没有找到匹配的MV条目，换一个歌手名或类型词再试试。</div>
+        </section>
+
+        <!-- 最新更新 -->
+        <section class="section" id="latest">
+          <div class="section-head">
+            <div>
+              <h2>最新更新与热播动态</h2>
+              <div class="sub">11 月 25 日当天及近三日上线的条目</div>
+            </div>
+          </div>
+          <div class="update-list">
+            <div class="update-item">
+              <div class="up-time"><b>今天</b>09:40</div>
+              <div class="up-main"><b>林澈《候鸟南飞》官方版</b><span>4:12 完整版上线，盐场实景拍摄，同步开放 1080P 与 4K 画质。</span></div>
+              <span class="up-tag">首发</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>今天</b>11:05</div>
+              <div class="up-main"><b>SUNSET6《霓虹倒影》舞蹈版</b><span>一镜到底版本首播，与官方版共用同一首歌，编舞展示更完整。</span></div>
+              <span class="up-tag">舞蹈版</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>今天</b>14:20</div>
+              <div class="up-main"><b>《长街旧梦》电影原声MV</b><span>解禁正片未收录的两分钟长镜头，苏晚棠演唱主题曲。</span></div>
+              <span class="up-tag">电影原声</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>昨天</b>20:10</div>
+              <div class="up-main"><b>MINA《季节编号》练习室版</b><span>新增练习室机位，去掉布景后能看清四段舞蹈的衔接方式。</span></div>
+              <span class="up-tag">练习室版</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>昨天</b>18:32</div>
+              <div class="up-main"><b>Ivy Moore《Glass Ocean》幕后花絮</b><span>8 分钟水下拍摄纪录，含摄影棚布光与安全团队工作画面。</span></div>
+              <span class="up-tag">花絮</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 23 日</b></div>
+              <div class="up-main"><b>K.O.Z《黑夜跑酷》第二机位</b><span>追加侧面跟拍机位，能看清跑动路线与轻轨站台的实际距离。</span></div>
+              <span class="up-tag">多机位</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 22 日</b></div>
+              <div class="up-main"><b>北纬二十二《夜航船》现场版修复</b><span>重新混音并替换为仓库现场收音，低频部分比原版清晰。</span></div>
+              <span class="up-tag">修复</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 21 日</b></div>
+              <div class="up-main"><b>陈屿《清晨礼物》导演剪辑版</b><span>比官方版多出 40 秒，补上了切水果前后的两个空镜。</span></div>
+              <span class="up-tag">导演剪辑</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 20 日</b></div>
+              <div class="up-main"><b>《星海童话》动画主题MV 分镜稿</b><span>公开 26 张手绘分镜，标注了三维段落与手绘段落的切换点。</span></div>
+              <span class="up-tag">分镜</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 18 日</b></div>
+              <div class="up-main"><b>Aurora Lin《磁性少女》字体设计稿</b><span>公开歌词版使用的三套可变字体与变形参数。</span></div>
+              <span class="up-tag">设计稿</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 16 日</b></div>
+              <div class="up-main"><b>海雾乐队《无言的还》剧情版加长</b><span>补拍渔村清晨段落，总时长从 4:50 延长到 5:41。</span></div>
+              <span class="up-tag">加长</span>
+            </div>
+            <div class="update-item">
+              <div class="up-time"><b>11 月 14 日</b></div>
+              <div class="up-main"><b>周予安《下午四点》4K 重制</b><span>原始胶片素材重新扫描，理发店内的暖光层次明显改善。</span></div>
+              <span class="up-tag">重制</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 分类入口 -->
+        <section class="section" id="category">
+          <div class="section-head">
+            <div>
+              <h2>按类型进入</h2>
+              <div class="sub">8 个垂类入口，对应不同的观看诉求</div>
+            </div>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-item" href="/#picks"><b>华语流行MV</b><span>1,420 支 · 专辑概念影像与抒情叙事为主</span></a>
+            <a class="cat-item" href="/#picks"><b>欧美热单MV</b><span>860 支 · 视觉先行、单曲预告影像密集</span></a>
+            <a class="cat-item" href="/#picks"><b>日韩舞曲MV</b><span>740 支 · 官方版、舞蹈版、练习室版并行</span></a>
+            <a class="cat-item" href="/#picks"><b>电影原声MV</b><span>310 支 · 借用正片班底，常含未收录镜头</span></a>
+            <a class="cat-item" href="/#picks"><b>独立民谣MV</b><span>290 支 · 低成本手持拍摄，生活纪录质感</span></a>
+            <a class="cat-item" href="/#picks"><b>说唱MV</b><span>380 支 · 城市空间跟拍与节奏点设计</span></a>
+            <a class="cat-item" href="/#picks"><b>乐队现场MV</b><span>210 支 · 录音室同步收音，长镜头不切</span></a>
+            <a class="cat-item" href="/#picks"><b>动画主题MV</b><span>260 支 · 手绘与三维混合，常含片外支线</span></a>
+          </div>
+        </section>
+
+        <!-- 深度解析 -->
+        <section class="section" id="deep">
+          <div class="section-head">
+            <div>
+              <h2>深度解析：同一首歌的多个画面版本怎么区分</h2>
+              <div class="sub">版本差异、导演语言与判断维度</div>
+            </div>
+          </div>
+          <div class="deep">
+            <p>
+              一首歌在发行后推出三到五个画面版本，已经是当下的常规操作。对观众来说，真正的问题不是「有没有完整版」，而是「这几个版本到底差在哪、先看哪一个」。下面从版本类型、导演语言和判断维度三个层面拆开讲。
+            </p>
+
+            <h3>一、五个常见画面版本的实际差别</h3>
+            <p>
+              <strong>官方版</strong>是唱片公司主推的正式影像，预算最高，通常承担塑造歌手形象的功能。它未必讲故事，但一定有一个明确的视觉主张。<strong>舞蹈版</strong>把镜头交给编舞，机位更贴近身体，适合看动作编排与队形变化。<strong>剧情版</strong>与官方版共用同一首歌，但另拍一条故事线，常见于官方版偏形象展示、而歌曲本身叙事性较强的情况。
+            </p>
+            <p>
+              <strong>现场版</strong>记录演唱会或录音室 live，语气更松弛，往往能听出编曲的现场调整。<strong>歌词版</strong>以文字与动态排版为主，制作周期短，常在正式MV之前先行发布，起到预热作用。这五类之间没有高下，只是服务的目的不同。
+            </p>
+
+            <h3>二、同一首歌的三个版本，重点看什么</h3>
+            <div class="compare">
+              <div class="cmp-cell"><b>官方版</b><span>看视觉主张是否成立、场景与歌曲气质是否咬合、导演有没有稳定的影像语言。</span></div>
+              <div class="cmp-cell"><b>舞蹈版</b><span>看编舞与节拍的对齐度、队形换位的时机、镜头是否真的让动作可读。</span></div>
+              <div class="cmp-cell"><b>现场版</b><span>看同步收音的完成度、编曲改动、乐手之间的互动，以及有没有保留环境声。</span></div>
+            </div>
+            <p>
+              以 MINA《季节编号》为例，官方版用四套场景对应四季，重点在概念执行；练习室版去掉布景后，四段舞蹈的衔接方式才变得清晰。两个版本不是替代关系，先看官方版建立整体印象，再看练习室版理解动作结构，顺序反过来会损失一部分信息。
+            </p>
+
+            <h3>三、判断一支MV是否值得完整看完的三个维度</h3>
+              <ul>
+                <li><strong>导演的影像语言是否稳定。</strong>看这位导演过往三支作品，如果镜头调度、色彩和剪辑节奏有一致性，新作通常不会失手。</li>
+                <li><strong>画面版本与歌曲气质是否匹配。</strong>一首慢板民谣配水下大制作，往往不如一台手持机拍厨房来得贴切。匹配度比预算更能决定观感。</li>
+                <li><strong>这支MV是服务歌曲还是自成作品。</strong>前者看完更懂歌，后者脱离歌曲也能单独成立。两类都值得看，但预期不同。</li>
+              </ul>
+
+            <h3>四、容易被忽略的两类条目</h3>
+            <p>
+              一是<strong>导演剪辑版</strong>。它常比官方版长 30 秒到 1 分钟，补回的多是空镜与过渡段落，对理解整体节奏有帮助。二是<strong>幕后花絮</strong>。水下拍摄、连续跟拍、动画分镜这类高难度制作，花絮里往往藏着比正片更具体的信息，比如布光方式、安全团队配置、分镜与成片的对应关系。
+            </p>
+            <p>
+              天堂mv免费mv在线观看完整版在条目页标注了画面版本、时长、导演与专辑出处，正是为了让这层区分在点开之前就可见。同一位歌手的多个版本会归在同一个条目组下，避免在搜索结果里反复辨认。
+            </p>
+          </div>
+        </section>
+
+        <!-- 观看指南 -->
+        <section class="section" id="guide">
+          <div class="section-head">
+            <div>
+              <h2>观看路径：第一次来从哪支开始</h2>
+              <div class="sub">按消费顺序排列，不是页面操作说明</div>
+            </div>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <b>先确认自己想看的是歌还是画面</b>
+              <span>想听歌，优先选歌词版或现场版，信息密度低、干扰少；想看画面，直接进官方版与剧情版，这两类才是导演真正投入创作的地方。</span>
+            </div>
+            <div class="step">
+              <b>从近 30 天内的新条目入手</b>
+              <span>11 月 25 日前后上线的条目集中在华语流行与日韩舞曲两条线，制作水准普遍较高，用来建立对当前MV整体水平的判断最有效率。</span>
+            </div>
+            <div class="step">
+              <b>同一位歌手先看一支官方版，再看一支其他版本</b>
+              <span>官方版给出这位歌手的视觉定位，舞蹈版或现场版补上动作与声音的细节。两支看完，基本能判断要不要继续追这个人的其他作品。</span>
+            </div>
+            <div class="step">
+              <b>按导演而不是按歌手筛选</b>
+              <span>当你已经记住几位导演的名字，按导演浏览会比按歌手浏览更准。同一位导演在不同歌手身上的处理方式，本身就是一条值得看的线索。</span>
+            </div>
+            <div class="step">
+              <b>把长片和短片分开安排时间</b>
+              <span>5 分钟以上的剧情版、现场版适合单独留出时间；3 分钟左右的官方版与歌词版适合碎片时间。混在一起看，容易把长片的节奏感消耗掉。</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+          <div class="section-head">
+            <div>
+              <h2>常见问题</h2>
+              <div class="sub">关于版本、更新与选择的实际疑问</div>
+            </div>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>一支MV通常多久会推出舞蹈版或练习室版？</summary>
+              <div class="faq-body">视公司安排而定。日韩舞曲最常见的是官方版上线后 <b>3 到 7 天</b> 内放出练习室版，舞蹈版可能更晚，也可能与官方版同日上线。华语流行推出舞蹈版的频率较低，多数只发官方版与歌词版。若条目页标注了「多版本」，说明后续还会追加。</div>
+            </details>
+            <details>
+              <summary>官方版和剧情版是同一支MV吗？</summary>
+              <div class="faq-body">不是。两者共用同一首歌，但拍摄的是两条不同的影像。官方版通常承担形象展示，剧情版另拍一条有完整起承转合的故事线，演员和场景可能完全不同。判断方法很简单：看时长和演职员表，剧情版一般更长，且会单独列出演员。</div>
+            </details>
+            <details>
+              <summary>第一次接触某位歌手，从哪个版本开始看比较好？</summary>
+              <div class="faq-body">建议先看这位歌手播放量最高的那支<b>官方版</b>，它通常代表公司对其形象的定位。看完如果对编舞感兴趣，再补舞蹈版；如果对声音本身感兴趣，转去现场版。不建议一上来就看剧情版，故事线会分散对歌曲本身的注意力。</div>
+            </details>
+            <details>
+              <summary>MV 的「导演剪辑版」和官方版差在哪？</summary>
+              <div class="faq-body">差在剪辑权。官方版由唱片公司与导演共同确认，节奏更紧凑；导演剪辑版保留导演原本的段落安排，通常长 30 秒到 1 分钟，补回的多是空镜与过渡。对普通观众来说差异不大，但对想理解整体节奏设计的人，导演剪辑版信息更完整。</div>
+            </details>
+            <details>
+              <summary>歌词版MV算正式作品吗？值得看吗？</summary>
+              <div class="faq-body">算正式发布的影像，但制作定位不同。歌词版周期短、成本低，常在官方版之前先行上线做预热。它值得看的地方在字体设计与动态排版，部分作品的排版质量甚至高于官方版。若你更在意画面叙事，可以直接跳过。</div>
+            </details>
+            <details>
+              <summary>同一首歌有多个版本，评分是按哪个版本算的？</summary>
+              <div class="faq-body">评分按<b>单个画面版本</b>分别计算，不合并。官方版、舞蹈版、现场版各有独立分数，反映的是这一支影像的完成度。因此会出现同一首歌官方版 8.9 分、练习室版 8.4 分的情况，属于正常差异。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 用户评论 -->
+        <section class="section" id="comments">
+          <div class="section-head">
+            <div>
+              <h2>乐迷评论</h2>
+              <div class="sub">近三日围绕具体条目的讨论</div>
+            </div>
+          </div>
+          <div class="comment-grid">
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ff5b7f">南</span><span class="cm-name">南风过境</span><span class="cm-time">今天 10:12</span></div>
+              <p class="cm-text">《候鸟南飞》官方版那个退潮滩涂的长镜头太稳了，副歌进航拍的时候一点不突兀。林澈这次没走大制作路线，反而更耐看。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#5ad1e6">镜</span><span class="cm-name">镜面地板</span><span class="cm-time">今天 11:38</span></div>
+              <p class="cm-text">SUNSET6 舞蹈版一镜到底确实厉害，但后半段慢放有点多，我更想看完整速度的版本。编舞本身没问题，是剪辑取舍的问题。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ffb457">长</span><span class="cm-name">长街听雨</span><span class="cm-time">今天 15:02</span></div>
+              <p class="cm-text">冲着《长街旧梦》原声MV来的，结尾那两分钟长镜头在院线版里真没有，值回票价。苏晚棠的声音配雨夜画面，情绪拉得很满。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#5fd0a0">海</span><span class="cm-name">海盐汽水</span><span class="cm-time">今天 16:44</span></div>
+              <p class="cm-text">Ivy Moore 的水下拍摄棚花絮比正片还好看，能看到安全员一直在画面边缘待命。这种制作规模确实不是一般单曲能比的。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#9b7bff">慢</span><span class="cm-name">慢速生活</span><span class="cm-time">昨天 19:20</span></div>
+              <p class="cm-text">周予安《下午四点》重制版暖光层次明显好了，之前那版理发店看着有点发灰。单场景拍四分钟不闷，导演对时间的处理很准。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ff7a5c">潮</span><span class="cm-name">潮汐表读者</span><span class="cm-time">昨天 21:05</span></div>
+              <p class="cm-text">海雾乐队剧情版加长之后，渔村清晨那段的留白终于接上了。之前 4:50 的版本结尾太急，现在 5:41 舒服很多。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#4fa8ff">夜</span><span class="cm-name">夜航船客</span><span class="cm-time">昨天 22:31</span></div>
+              <p class="cm-text">北纬二十二现场版修复后低频清楚了不止一点，之前仓库收音有点糊。六个人围一圈不切的拍法，比很多大制作现场都真诚。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ff5b7f">季</span><span class="cm-name">四季刻度</span><span class="cm-time">11 月 24 日</span></div>
+              <p class="cm-text">MINA《季节编号》练习室版终于能看清四段舞蹈怎么衔接的了，官方版布景太满反而挡动作。建议先看练习室再看官方版。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#5ad1e6">无</span><span class="cm-name">无照明区</span><span class="cm-time">11 月 24 日</span></div>
+              <p class="cm-text">K.O.Z 那个重庆跑酷的第二机位加得好，之前只看到正面跟拍，现在能看出路线其实绕了两次天桥。节奏点对得是真准。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ffb457">三</span><span class="cm-name">三十七度</span><span class="cm-time">11 月 23 日</span></div>
+              <p class="cm-text">陈屿导演剪辑版多出来的两个空镜其实挺关键，切水果前后的停顿让整首歌慢下来了。官方版为了卡时长剪掉，有点可惜。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#5fd0a0">字</span><span class="cm-name">字体观察员</span><span class="cm-time">11 月 23 日</span></div>
+              <p class="cm-text">Aurora Lin 那支歌词版的字体设计稿公开后才知道用了三套可变字体，副歌翻转是参数驱动的，不是逐帧做。这个思路值得学。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#9b7bff">星</span><span class="cm-name">星海片场</span><span class="cm-time">11 月 22 日</span></div>
+              <p class="cm-text">《星海童话》分镜稿里三维和手绘的切换点标得很细，正片看的时候没意识到有这么多处。动画主题MV里算用心的一支。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#4fa8ff">玻</span><span class="cm-name">玻璃海</span><span class="cm-time">11 月 22 日</span></div>
+              <p class="cm-text">中性说一句，《Glass Ocean》画面是好看，但水下摄影这几年用得有点多，惊喜感比预期低。歌本身还是不错的。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ff7a5c">磁</span><span class="cm-name">磁性收尾</span><span class="cm-time">11 月 21 日</span></div>
+              <p class="cm-text">歌词版能比官方版先出圈，说明画面不一定要贵。字体和节拍的咬合做好了，三分钟照样看得下去。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#ff5b7f">候</span><span class="cm-name">候鸟观察</span><span class="cm-time">11 月 21 日</span></div>
+              <p class="cm-text">林澈这次没用一句对白，靠脚步和环境声推情绪，在华语流行里算克制的。希望后续别加旁白版本，现在这样就很好。</p>
+            </div>
+            <div class="comment">
+              <div class="cm-head"><span class="avatar" style="background:#5ad1e6">编</span><span class="cm-name">编舞笔记</span><span class="cm-time">11 月 20 日</span></div>
+              <p class="cm-text">SUNSET6 副歌落点的手部细节，慢放之后才看清楚，之前一直以为是肩膀带动，其实是手腕先转。舞蹈版的价值就在这。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 相关资讯 -->
+        <section class="section" id="news">
+          <div class="section-head">
+            <div>
+              <h2>相关资讯</h2>
+              <div class="sub">近 30 天内的条目上线与版本动态</div>
+            </div>
+          </div>
+          <div class="news-grid">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-dongji08/600/400" width="600" height="400" loading="lazy" alt="秋季档专辑概念影像上线资讯配图">
+              <div class="news-body">
+                <b>秋季档专辑概念影像集中上线，华语流行单支预算抬升</b>
+                <span>11 月 10 日至 25 日间，共有 14 支专辑主打MV上线，其中 9 支采用实景长镜头拍摄。</span>
+                <span class="news-date">2026-11-25</span>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-wudao09/600/400" width="600" height="400" loading="lazy" alt="练习室版独立发布趋势资讯配图">
+              <div class="news-body">
+                <b>练习室版与舞蹈版分开发布成为日韩舞曲常规操作</b>
+                <span>本月上线的 11 支日韩舞曲中，有 8 支在官方版后一周内追加了练习室机位。</span>
+                <span class="news-date">2026-11-22</span>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-dianying10/600/400" width="600" height="400" loading="lazy" alt="电影原声MV借用正片班底资讯配图">
+              <div class="news-body">
+                <b>电影原声MV借用正片摄影班底，《长街旧梦》解禁未收录镜头</b>
+                <span>主题曲MV结尾两分钟长镜头未出现在院线版，导演确认系主动剪除。</span>
+                <span class="news-date">2026-11-25</span>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-shuichang11/600/400" width="600" height="400" loading="lazy" alt="水下摄影棚拍摄花絮公开资讯配图">
+              <div class="news-body">
+                <b>《Glass Ocean》水下拍摄花絮公开，安全团队全程待命</b>
+                <span>8 分钟纪录短片披露摄影棚布光方案与水下升降机的实际使用方式。</span>
+                <span class="news-date">2026-11-19</span>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-ziti12/600/400" width="600" height="400" loading="lazy" alt="歌词版可变字体设计稿公开资讯配图">
+              <div class="news-body">
+                <b>歌词版MV字体设计稿公开，可变字体参数驱动成新做法</b>
+                <span>《磁性少女》团队公开三套字体与变形参数，副歌翻转由参数控制而非逐帧。</span>
+                <span class="news-date">2026-11-18</span>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-fenjing13/600/400" width="600" height="400" loading="lazy" alt="动画主题MV分镜稿公开资讯配图">
+              <div class="news-body">
+                <b>《星海童话》公开 26 张分镜稿，标注手绘与三维切换点</b>
+                <span>分镜稿显示正片中手绘段落占比约四成，集中在两段副歌之间。</span>
+                <span class="news-date">2026-11-15</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 相关推荐 -->
+        <section class="section" id="related">
+          <div class="section-head">
+            <div>
+              <h2>延伸方向</h2>
+              <div class="sub">从当前条目往外走的具体线索</div>
+            </div>
+          </div>
+          <div class="tag-index">
+            <a href="/#picks">盐场实景拍摄<em>候鸟南飞</em></a>
+            <a href="/#picks">一镜到底编舞<em>SUNSET6</em></a>
+            <a href="/#deep">导演剪辑版对照<em>版本比较</em></a>
+            <a href="/#picks">水下摄影棚制作<em>Glass Ocean</em></a>
+            <a href="/#faq">歌词版动态排版<em>字体设计</em></a>
+            <a href="/#picks">旧仓库同步收音<em>夜航船</em></a>
+            <a href="/#picks">城市立体交通跟拍<em>黑夜跑酷</em></a>
+            <a href="/#deep">动画分镜与成片对照<em>星海童话</em></a>
+          </div>
+        </section>
+
+        <!-- 榜单 -->
+        <section class="section" id="rank">
+          <div class="section-head">
+            <div>
+              <h2>本周 MV 热度榜</h2>
+              <div class="sub">统计周期 11 月 19 日至 11 月 25 日</div>
+            </div>
+          </div>
+          <div class="rank-list">
+            <div class="rank-item">
+              <span class="rk top1">1</span>
+              <div class="rank-main"><b>《长街旧梦》电影原声MV</b><span>苏晚棠 · 电影原声 · 5:06</span></div>
+              <div class="spark"><i style="height:60%"></i><i style="height:82%"></i><i style="height:70%"></i><i style="height:96%"></i></div>
+              <span class="rank-heat">98.6</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk top2">2</span>
+              <div class="rank-main"><b>MINA《季节编号》官方版</b><span>MINA · 日韩舞曲 · 3:34</span></div>
+              <div class="spark"><i style="height:70%"></i><i style="height:64%"></i><i style="height:88%"></i><i style="height:92%"></i></div>
+              <span class="rank-heat">96.3</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk top3">3</span>
+              <div class="rank-main"><b>Ivy Moore《Glass Ocean》官方版</b><span>Ivy Moore · 欧美热单 · 3:54</span></div>
+              <div class="spark"><i style="height:58%"></i><i style="height:76%"></i><i style="height:84%"></i><i style="height:80%"></i></div>
+              <span class="rank-heat">94.1</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk">4</span>
+              <div class="rank-main"><b>林澈《候鸟南飞》官方版</b><span>林澈 · 华语流行 · 4:12</span></div>
+              <div class="spark"><i style="height:44%"></i><i style="height:66%"></i><i style="height:90%"></i><i style="height:74%"></i></div>
+              <span class="rank-heat">92.8</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk">5</span>
+              <div class="rank-main"><b>K.O.Z《黑夜跑酷》官方版</b><span>K.O.Z · 说唱 · 3:16</span></div>
+              <div class="spark"><i style="height:52%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:78%"></i></div>
+              <span class="rank-heat">90.5</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk">6</span>
+              <div class="rank-main"><b>SUNSET6《霓虹倒影》舞蹈版</b><span>SUNSET6 · 日韩舞曲 · 3:28</span></div>
+              <div class="spark"><i style="height:48%"></i><i style="height:58%"></i><i style="height:72%"></i><i style="height:68%"></i></div>
+              <span class="rank-heat">88.9</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk">7</span>
+              <div class="rank-main"><b>北纬二十二《夜航船》现场版</b><span>北纬二十二 · 乐队现场 · 6:22</span></div>
+              <div class="spark"><i style="height:40%"></i><i style="height:54%"></i><i style="height:60%"></i><i style="height:66%"></i></div>
+              <span class="rank-heat">86.4</span>
+            </div>
+            <div class="rank-item">
+              <span class="rk">8</span>
+              <div class="rank-main"><b>《星海童话》动画主题MV</b><span>叶知秋 · 动画主题 · 4:04</span></div>
+              <div class="spark"><i style="height:46%"></i><i style="height:50%"></i><i style="height:58%"></i><i style="height:62%"></i></div>
+              <span class="rank-heat">84.7</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="aside-col" aria-label="辅助信息">
+        <div class="aside-card">
+          <div class="aside-head">今日热看</div>
+          <div class="hot-list">
+            <a class="hot-item" href="/#picks"><span class="hot-idx">1</span><span class="hot-txt"><b>《长街旧梦》电影原声MV</b><span>苏晚棠 · 21.8 万播放</span></span></a>
+            <a class="hot-item" href="/#picks"><span class="hot-idx">2</span><span class="hot-txt"><b>MINA《季节编号》官方版</b><span>18.7 万播放</span></span></a>
+            <a class="hot-item" href="/#picks"><span class="hot-idx">3</span><span class="hot-txt"><b>Ivy Moore《Glass Ocean》</b><span>15.2 万播放</span></span></a>
+            <a class="hot-item" href="/#picks"><span class="hot-idx">4</span><span class="hot-txt"><b>林澈《候鸟南飞》</b><span>12.6 万播放</span></span></a>
+            <a class="hot-item" href="/#picks"><span class="hot-idx">5</span><span class="hot-txt"><b>K.O.Z《黑夜跑酷》</b><span>11.3 万播放</span></span></a>
+            <a class="hot-item" href="/#picks"><span class="hot-idx">6</span><span class="hot-txt"><b>SUNSET6《霓虹倒影》舞蹈版</b><span>9.4 万播放</span></span></a>
+          </div>
+        </div>
+
+        <div class="aside-card">
+          <div class="aside-head">版本速查</div>
+          <div class="aside-body">
+            <p><strong>官方版</strong>：公司主推，预算最高，塑造形象。</p>
+            <p><strong>舞蹈版</strong>：镜头贴身体，看编舞与队形。</p>
+            <p><strong>剧情版</strong>：另拍故事线，常比官方版长。</p>
+            <p><strong>现场版</strong>：演唱会或录音室 live，语气松弛。</p>
+            <p style="margin-bottom:0"><strong>歌词版</strong>：动态排版为主，上线最快。</p>
+          </div>
+        </div>
+
+        <div class="aside-card">
+          <div class="aside-head">热门搜索词</div>
+          <div class="mini-tags">
+            <a href="/#picks">候鸟南飞 MV</a>
+            <a href="/#picks">季节编号 练习室</a>
+            <a href="/#deep">导演剪辑版</a>
+            <a href="/#picks">Glass Ocean 花絮</a>
+            <a href="/#picks">长街旧梦 原声</a>
+            <a href="/#deep">一镜到底 编舞</a>
+            <a href="/#picks">夜航船 现场</a>
+            <a href="/#picks">星海童话 分镜</a>
+          </div>
+        </div>
+
+        <div class="aside-card">
+          <div class="aside-head">更新节奏</div>
+          <div class="aside-body">
+            工作日每天 <strong>09:30</strong> 与 <strong>16:00</strong> 两次更新，周末合并为 <strong>11:00</strong> 一次。今日已更新 <strong>18</strong> 支，其中华语流行 7 支、日韩舞曲 6 支、其余 5 支。
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="/#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 6.5v11l9-5.5-9-5.5Z" fill="#fff"/><circle cx="6" cy="12" r="2.4" stroke="#fff" stroke-width="1.6"/></svg>
+          </span>
+          <span class="logo-text">天堂<span>mv</span></span>
+        </a>
+        <p>华语流行、欧美热单与日韩舞曲的完整版MV收录站，标注画面版本、导演与专辑出处，帮你在点开之前就分清官方版、舞蹈版与剧情版。</p>
+      </div>
+      <div class="footer-col">
+        <h4>MV 频道</h4>
+        <a href="/#category">华语流行MV</a>
+        <a href="/#category">欧美热单MV</a>
+        <a href="/#category">日韩舞曲MV</a>
+        <a href="/#category">电影原声MV</a>
+        <a href="/#category">动画主题MV</a>
+      </div>
+      <div class="footer-col">
+        <h4>内容栏目</h4>
+        <a href="/#picks">精选MV推荐</a>
+        <a href="/#latest">最新更新</a>
+        <a href="/#deep">版本深度解析</a>
+        <a href="/#guide">观看路径</a>
+        <a href="/#rank">本周热度榜</a>
+      </div>
+      <div class="footer-col">
+        <h4>帮助与说明</h4>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comments">乐迷评论</a>
+        <a href="/#news">相关资讯</a>
+        <a href="/#related">延伸方向</a>
+        <a href="/#overview">领域概览</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>本站内容为影像条目索引与介绍，MV 著作权归各唱片公司及制作方所有。</span>
+      <span>条目数据统计截至 2026-11-25 · 页面内容以当天更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端菜单
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  }
+
+  // 本地搜索筛选
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var grid = document.getElementById('pickGrid');
+  var empty = document.getElementById('emptyTip');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.mv-card')) : [];
+
+  function runSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.classList.remove('hidden'); });
+      if(empty){ empty.classList.remove('show'); }
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var txt = c.textContent.toLowerCase();
+      var match = txt.indexOf(q) !== -1;
+      c.classList.toggle('hidden', !match);
+      if(match){ hit++; }
+    });
+    if(empty){ empty.classList.toggle('show', hit === 0); }
+    document.getElementById('picks').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  if(btn){ btn.addEventListener('click', runSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(!input.value.trim()){
+        cards.forEach(function(c){ c.classList.remove('hidden'); });
+        if(empty){ empty.classList.remove('show'); }
+      }
+    });
+  }
+
+  // 随机一支
+  var randomBtn = document.getElementById('randomBtn');
+  if(randomBtn && cards.length){
+    randomBtn.addEventListener('click', function(){
+      cards.forEach(function(c){ c.classList.remove('hidden'); });
+      if(empty){ empty.classList.remove('show'); }
+      if(input){ input.value = ''; }
+      var pool = cards.filter(function(c){ return !c.classList.contains('hidden'); });
+      var pick = pool[Math.floor(Math.random() * pool.length)];
+      if(pick){
+        pick.scrollIntoView({behavior:'smooth', block:'center'});
+        pick.style.transition = 'box-shadow .3s, transform .3s';
+        pick.style.boxShadow = '0 0 0 2px #ff5b7f, 0 14px 34px rgba(255,91,127,.3)';
+        setTimeout(function(){ pick.style.boxShadow = ''; }, 1600);
+      }
+    });
+  }
+})();
+</script>
+</body>
+                                                                                                                                   </html>
