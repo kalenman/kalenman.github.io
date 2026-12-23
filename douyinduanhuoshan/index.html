@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音短火山登录_多渠道授权入口_账号安全与异常处理</title>
+<meta name="description" content="抖音短火山登录官方说明中心，提供抖音短火山登录入口指引、多渠道授权验证、账号安全保护、登录异常排查与常见问题解答。">
+<meta name="keywords" content="抖音短火山登录,抖音登录入口,短火山授权登录,抖音账号安全,登录异常处理">
+<meta name="author" content="抖音短火山登录说明中心">
+<meta property="og:title" content="抖音短火山登录_多渠道授权入口_账号安全与异常处理">
+<meta property="og:description" content="抖音短火山登录说明中心，提供登录入口指引、授权验证、安全保护与异常处理方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-dark:#1b3fbf;
+  --brand-soft:#e8eeff;
+  --accent:#ff4d6d;
+  --ink:#101a2e;
+  --ink-2:#3a4860;
+  --ink-3:#6a788f;
+  --line:#dde3ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1fab75;
+  --warn:#d9822b;
+  --radius:18px;
+  --shadow:0 10px 34px rgba(16,26,46,.09);
+  --shadow-sm:0 4px 14px rgba(16,26,46,.07);
+  --maxw:1200px;
+  --step:clamp(1rem, .6rem + 1.2vw, 1.25rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:var(--step);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.1rem+1.6vw,2.05rem);letter-spacing:.02em}
+h3{font-size:clamp(1.12rem,1rem+.5vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem, var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.4rem,1.6rem+3vw,4.5rem) 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5em;
+  font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.35em .95em;border-radius:999px;margin-bottom:.9em;
+}
+.lead{color:var(--ink-2);max-width:64ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,252,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:70px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.02rem,.9rem+.4vw,1.22rem);
+  color:var(--ink);letter-spacing:.01em;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),#6a8cff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(43,92,255,.32);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5em .8em;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a:focus-visible,a:focus-visible,button:focus-visible{
+  outline:3px solid rgba(43,92,255,.45);outline-offset:2px;border-radius:8px;
+}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink-2);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 88% -10%, rgba(43,92,255,.16), transparent 62%),
+    radial-gradient(720px 420px at 4% 110%, rgba(255,77,109,.13), transparent 60%),
+    linear-gradient(180deg,#fdfdff,#f0f4ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.4rem,1rem+2.6vw,3.4rem);
+  align-items:center;padding:clamp(2.2rem,1.4rem+3.6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.85rem,1.25rem+2.9vw,3.15rem);letter-spacing:.005em;
+  margin-bottom:.5em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero .lead{font-size:clamp(1rem,.94rem+.35vw,1.12rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 .9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45em;
+  padding:.72em 1.5em;border-radius:12px;border:1px solid transparent;
+  font-weight:700;font-size:.96rem;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(43,92,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.hero-tags li{
+  font-size:.84rem;color:var(--ink-2);background:#fff;border:1px solid var(--line);
+  padding:.3em .85em;border-radius:999px;
+}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(16,26,46,.72);color:#fff;backdrop-filter:blur(6px);
+  border-radius:14px;padding:.7em .95em;font-size:.84rem;line-height:1.5;
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:1rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.1rem;box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:clamp(1.35rem,1.1rem+.7vw,1.75rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d3f5}
+.card h3{margin-bottom:.5em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7em}
+.card .num{
+  display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.card-media{border-radius:14px;overflow:hidden;margin-bottom:1rem;border:1px solid var(--line)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1.2rem 0 1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45em 1.05em;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(43,92,255,.26)}
+.search-box{display:flex;margin-left:auto;gap:.4rem;min-width:min(100%,270px)}
+.search-box input{
+  flex:1;padding:.6em .9em;border:1px solid var(--line);border-radius:12px;background:#fff;
+  font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:3px solid rgba(43,92,255,.22)}
+.search-hint{width:100%;font-size:.86rem;color:var(--ink-3)}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* login panel */
+.login-panel{
+  background:linear-gradient(150deg,#0f1c3d,#1b3fbf 62%,#2b5cff);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,1.2rem+2vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,1rem+2vw,2.6rem);align-items:start;
+  box-shadow:var(--shadow);
+}
+.login-panel h2{color:#fff}
+.login-panel p{color:#dbe4ff}
+.login-panel .eyebrow{background:rgba(255,255,255,.16);color:#e6ecff}
+.login-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.login-list li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.8em 1em;font-size:.94rem;
+}
+.login-list strong{display:block;color:#fff}
+.login-list span{color:#c9d6ff;font-size:.88rem}
+.btn-light{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.btn-light:hover{background:#eaf0ff;transform:translateY(-2px);text-decoration:none}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem}
+th,td{padding:.85em 1em;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:#eef2ff;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7f9ff}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1.05em 1.2em;
+  display:flex;gap:1rem;align-items:center;justify-content:space-between;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q .ic{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2em}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.1em}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:.2em 0 0}
+
+/* interactions row */
+.like-fav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.5em;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.5em 1.05em;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  transition:.18s;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand-dark)}
+.pill[aria-pressed="true"]{background:var(--brand-soft);border-color:#b9c9ff;color:var(--brand-dark)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.pill[aria-pressed="true"] .dot{background:var(--brand)}
+
+/* news list */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.15rem;
+  transition:.2s;
+}
+.news-item:hover{border-color:#c7d3f5;box-shadow:var(--shadow-sm);transform:translateX(3px)}
+.news-date{font-size:.82rem;color:var(--brand-dark);font-weight:700;background:var(--brand-soft);padding:.25em .7em;border-radius:8px;white-space:nowrap}
+.news-item h3{font-size:1rem;margin:0 0 .15em}
+.news-item p{font-size:.88rem;color:var(--ink-3);margin:0}
+.news-tag{font-size:.78rem;color:var(--ink-3);white-space:nowrap}
+
+/* footer */
+.site-footer{background:#0d1730;color:#b9c5dd;padding:clamp(2.2rem,1.6rem+2vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .9em}
+.site-footer a{color:#b9c5dd;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.84rem;color:#8796b5;
+}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7em 1.2em;border-radius:0 0 12px 0;z-index:100;
+}
+.skip-link:focus{left:0}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(43,92,255,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .login-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:74px}
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.75em .8em;font-size:1rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .news-tag{justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://douyin-duanhuoshan-login.example/#website",
+      "name":"抖音短火山登录",
+      "url":"https://douyin-duanhuoshan-login.example/",
+      "inLanguage":"zh-CN",
+      "description":"抖音短火山登录说明中心，提供登录入口指引、多渠道授权验证与账号安全服务。",
+      "publisher":{"@id":"https://douyin-duanhuoshan-login.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://douyin-duanhuoshan-login.example/#org",
+      "name":"抖音短火山登录说明中心",
+      "url":"https://douyin-duanhuoshan-login.example/",
+      "areaServed":"中国大陆",
+      "knowsAbout":["抖音短火山登录","短火山授权登录","抖音账号安全","登录异常处理"]
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://douyin-duanhuoshan-login.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"抖音短火山登录入口在哪里获取？","acceptedAnswer":{"@type":"Answer","text":"请通过官方客户端内的登录页面进入，或在浏览器访问官方域名后跳转授权页，避免使用来源不明的第三方页面。"}},
+        {"@type":"Question","name":"收不到短信验证码怎么办？","acceptedAnswer":{"@type":"Answer","text":"先确认手机号填写正确、信号正常，等待60秒后重试；仍失败可切换语音验证或改用已绑定的第三方授权方式登录。"}},
+        {"@type":"Question","name":"换手机后需要重新登录吗？","acceptedAnswer":{"@type":"Answer","text":"更换设备后需重新完成授权验证，并建议开启二次验证，同时在安全中心检查已登录设备列表。"}},
+        {"@type":"Question","name":"提示登录环境异常如何处理？","acceptedAnswer":{"@type":"Answer","text":"确认网络稳定、时间同步正确，关闭代理与加速工具后重试；频繁切换网络时建议使用固定网络完成验证。"}},
+        {"@type":"Question","name":"账号被异地登录如何保护？","acceptedAnswer":{"@type":"Answer","text":"立即修改密码、退出全部设备登录状态，开启二次验证，并核查第三方应用的授权列表，必要时提交申诉。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抖音短火山登录 首页">
+      <span class="logo-mark" aria-hidden="true">抖</span>
+      <span>抖音短火山登录</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">登录概览</a></li>
+        <li><a href="#channels">登录渠道</a></li>
+        <li><a href="#security">安全验证</a></li>
+        <li><a href="#guide">操作指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">最新动态</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方说明中心 · 2026 年 12 月更新</span>
+        <h1>抖音短火山登录：<em>多渠道授权</em>与账号安全一站式指引</h1>
+        <p class="lead">抖音短火山登录是用户进入短火山生态内容与创作工具的关键环节。本页系统梳理登录入口的获取方式、短信与第三方授权的验证流程、设备管理要点以及常见异常的处理路径，帮助你在手机、平板和桌面端都完成一次顺畅、可追溯的登录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看登录操作指引</a>
+          <a class="btn btn-ghost" href="#security">了解安全验证</a>
+        </div>
+        <ul class="hero-tags">
+          <li>短信验证码验证</li>
+          <li>第三方授权登录</li>
+          <li>设备可信管理</li>
+          <li>异常登录排查</li>
+        </ul>
+        <div class="stats">
+          <div class="stat"><b>6 类</b><span>登录触发场景</span></div>
+          <div class="stat"><b>4 步</b><span>标准验证流程</span></div>
+          <div class="stat"><b>60 秒</b><span>验证码冷却时长</span></div>
+          <div class="stat"><b>24 小时</b><span>异常反馈受理</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="用户在手机上完成抖音短火山登录授权验证的操作场景" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">登录不是一次性动作：身份核验、设备绑定与授权确认共同构成完整的抖音短火山登录链路。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="wrap">
+      <span class="eyebrow">登录概览</span>
+      <h2>为什么抖音短火山登录需要多重校验</h2>
+      <p class="lead">短火山承载内容浏览、创作发布与互动数据，账号一旦被非本人操作，影响的不只是个人隐私，还涉及创作者的作品归属与收益结算。因此抖音短火山登录在设计上同时考虑便捷性与可验证性：既要让正常用户快速通过，也要在环境变化时留下可追溯的校验痕迹。</p>
+      <div class="grid-3" style="margin-top:1.8rem">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>身份确认优先</h3>
+          <p>登录的第一目标是确认操作者就是账号持有人。手机号验证码、已绑定第三方账号、设备指纹三类信息交叉印证，可以在不打扰用户的前提下完成基础判定。</p>
+          <p>当三项信息出现不一致时，系统会升级验证强度，而不是直接放行。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>设备状态可追踪</h3>
+          <p>每一次抖音短火山登录都会记录设备型号、系统版本、网络区域与登录时间。这些记录在安全中心以列表形式呈现，用户可以随时核对并移除陌生设备。</p>
+          <p>换机、重装、清除缓存都会触发重新登录，这属于正常现象。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>授权范围明确</h3>
+          <p>第三方授权登录时，页面会列明可获取的信息范围与授予的权限项。确认前请仔细阅读，避免把通讯录、位置等不必要的能力开放给存疑应用。</p>
+          <p>已授权的应用可在授权管理中逐个解除，解除后需重新登录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="channels" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">登录渠道</span>
+      <h2>抖音短火山登录支持的主流入口</h2>
+      <p class="lead">不同设备与使用场景适合不同的登录方式。下面按渠道整理特性、适用人群与注意事项，可使用筛选或搜索快速定位。</p>
+
+      <div class="filter-bar" role="group" aria-label="登录方式筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="phone" aria-pressed="false">手机号</button>
+        <button class="chip" data-filter="third" aria-pressed="false">第三方授权</button>
+        <button class="chip" data-filter="device" aria-pressed="false">设备检测</button>
+        <div class="search-box">
+          <input type="search" id="channelSearch" placeholder="搜索登录方式，如 验证码" aria-label="搜索登录方式">
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部登录方式，共 6 项。</p>
+      </div>
+
+      <div class="grid-3" id="channelGrid">
+        <article class="card channel" data-cat="phone" data-kw="手机号 短信 验证码 一键登录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=800&q=80" alt="通过手机短信验证码完成抖音短火山登录的界面示意" loading="lazy" width="800" height="500">
+          </div>
+          <h3>手机号短信验证码</h3>
+          <p>输入中国大陆手机号后获取 6 位验证码，60 秒内有效。适合首次注册、换机登录与新设备首次授权，是抖音短火山登录最通用的方式。</p>
+        </article>
+        <article class="card channel" data-cat="phone" data-kw="一键登录 本机号码 运营商">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="使用本机号码一键登录抖音短火山的移动端场景" loading="lazy" width="800" height="500">
+          </div>
+          <h3>本机号码一键登录</h3>
+          <p>由运营商网关核验本机 SIM 卡号码，无需手动输入验证码。要求手机未开启飞行模式、未双卡冲突，且应用已获得网络权限。</p>
+        </article>
+        <article class="card channel" data-cat="third" data-kw="第三方 授权 微信 账号绑定">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="选择第三方账号授权登录抖音短火山时的确认弹窗" loading="lazy" width="800" height="500">
+          </div>
+          <h3>第三方账号授权</h3>
+          <p>使用已绑定的第三方账号跳转确认，适合不方便接收短信的场景。授权前请核对页面域名与权限条目，确认无误后再点击同意。</p>
+        </article>
+        <article class="card channel" data-cat="device" data-kw="设备 扫码 桌面端 平板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="桌面端扫描二维码完成抖音短火山登录的跨设备流程" loading="lazy" width="800" height="500">
+          </div>
+          <h3>扫码登录（桌面端）</h3>
+          <p>在桌面端展示二维码，用已登录的移动端扫描确认。二维码有效期通常为两分钟，超时需刷新；请勿扫描来源不明的二维码。</p>
+        </article>
+        <article class="card channel" data-cat="device" data-kw="设备检测 新设备 登录异常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="新设备登录抖音短火山时触发的安全检测提示" loading="lazy" width="800" height="500">
+          </div>
+          <h3>新设备检测验证</h3>
+          <p>更换手机或在陌生网络下登录时，系统会追加一次人脸或短信核验。目的是防止账号被盗用，属于短视频账号安全策略的一部分。</p>
+        </article>
+        <article class="card channel" data-cat="phone" data-kw="语音验证 备用 核验">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80" alt="通过语音电话接收抖音短火山登录验证码的备用方式" loading="lazy" width="800" height="500">
+          </div>
+          <h3>语音电话验证</h3>
+          <p>短信通道拥堵或信号不佳时的备用方案，系统会拨打绑定手机播报验证码。请保持号码畅通，并在播报结束后及时填写。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的登录方式，请更换关键词或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">操作指引</span>
+      <h2>抖音短火山登录的标准四步流程</h2>
+      <p class="lead">无论选择哪种入口，登录流程都可以拆解为准备、验证、确认、复核四个阶段。按照这个顺序操作，可以显著降低反复尝试导致的验证码冷却与风控误判。</p>
+
+      <div class="grid-2" style="margin-top:1.8rem">
+        <div class="card">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>准备：确认账号与网络</h3>
+          <p>确认要登录的账号所绑定的手机号可正常接收短信，手机关闭飞行模式并保持良好信号。建议使用家庭或办公室的固定网络，避免在公共热点与移动数据之间频繁切换，因为网络抖动容易被判定为异常登录环境。</p>
+        </div>
+        <div class="card">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>验证：获取并填写凭证</h3>
+          <p>点击获取验证码后等待短信到达，通常 10 到 30 秒。填写时注意前后空格与数字混淆。若多次未收到，可切换语音验证，或改用第三方授权通道完成抖音短火山登录，避免连续点击触发频控。</p>
+        </div>
+        <div class="card">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>确认：核对授权范围</h3>
+          <p>跳转授权页时逐项查看信息范围与权限说明，确认后再同意。第三方应用若索取与功能无关的权限，应选择取消并退回，从官方入口重新发起登录更稳妥。</p>
+        </div>
+        <div class="card">
+          <span class="num" aria-hidden="true">4</span>
+          <h3>复核：检查设备列表</h3>
+          <p>登录成功后进入账号安全中心，查看最近登录设备与时间，移除不认识的记录，并开启二次验证。建议每季度复核一次授权应用列表，及时撤销不再使用的第三方连接。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.8rem">
+        <table>
+          <caption style="caption-side:top;text-align:left;padding:.9em 1em;font-weight:700;color:var(--ink-2)">抖音短火山登录异常提示与处理对照</caption>
+          <thead>
+            <tr><th scope="col">提示现象</th><th scope="col">可能原因</th><th scope="col">建议处理</th><th scope="col">预期恢复时间</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>验证码迟迟未到达</td><td>短信通道拥堵、号码欠费、拦截规则</td><td>等待 60 秒重试，检查拦截记录，改用语音验证</td><td>约 1–5 分钟</td></tr>
+            <tr><td>提示登录环境异常</td><td>网络频繁切换、代理工具、系统时间偏差</td><td>关闭代理，连接固定网络，校准系统时间后重试</td><td>即时生效</td></tr>
+            <tr><td>验证码错误次数过多</td><td>连续输入错误触发保护</td><td>停止尝试，等待冷却结束后重新获取</td><td>约 15 分钟</td></tr>
+            <tr><td>账号存在安全风险</td><td>异地登录、密码泄露、设备异常</td><td>修改密码，退出全部设备，提交身份核验</td><td>1–24 小时</td></tr>
+            <tr><td>授权页加载失败</td><td>网络不稳定、证书校验失败</td><td>切换网络、更新应用版本后重新发起授权</td><td>即时生效</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="security" style="padding-top:0">
+    <div class="wrap">
+      <div class="login-panel">
+        <div>
+          <span class="eyebrow">安全验证</span>
+          <h2>让你的抖音短火山登录更安全</h2>
+          <p>登录安全不是一次性设置，而是由多个开关共同构成的防线。建议在首次完成登录后，立即完成以下三项配置，它们能在账号被异常访问时争取到宝贵的处置时间。</p>
+          <ul class="login-list">
+            <li><strong>开启二次验证</strong><span>在密码或验证码之外增加一步核验，陌生设备首次登录时必须通过。</span></li>
+            <li><strong>定期清理授权应用</strong><span>保留正在使用的连接，撤销长期未使用或来源存疑的第三方授权。</span></li>
+            <li><strong>启用登录提醒</strong><span>新设备登录时推送通知，第一时间发现非本人操作并及时拦截。</span></li>
+            <li><strong>核对设备列表</strong><span>发现陌生设备立即移除，并同步更换登录密码与绑定手机号。</span></li>
+          </ul>
+        </div>
+        <div>
+          <figure style="margin:0 0 1.2rem;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.22)">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80" alt="账号安全中心展示抖音短火山登录设备记录与二次验证开关" loading="lazy" width="900" height="600">
+          </figure>
+          <p>安全中心的设备记录会保留最近若干次抖音短火山登录的设备指纹与时间信息，便于核对。若发现无法解释的记录，请优先修改密码并退出所有设备。</p>
+          <div class="like-fav">
+            <button class="pill" id="favBtn" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span id="favText">收藏这份安全清单</span>
+            </button>
+            <button class="pill" id="copyBtn">
+              <span class="dot" aria-hidden="true" style="background:var(--brand)"></span><span>复制本页链接</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于抖音短火山登录的高频疑问</h2>
+      <p class="lead">以下问题汇总自用户反馈较多的登录场景，涵盖验证码、设备更换、授权范围与账号保护。点击条目即可展开查看说明。</p>
+
+      <div class="faq" id="faqList" style="margin-top:1.6rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">抖音短火山登录入口应该从哪里获取？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请通过官方客户端内的登录页面进入，或在浏览器访问官方域名后跳转至授权页。切勿使用来源不明的短链接、群聊转发的二维码或第三方聚合页面，这类入口可能植入诱导授权的中间层。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短信验证码迟迟收不到怎么处理？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认手机号填写正确且信号正常，检查短信拦截或垃圾箱目录。等待冷却时间结束后重新获取，仍不成功可切换语音验证；若手机号已停用，需要通过账号申诉流程更换绑定号码后再完成抖音短火山登录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更换手机后是否需要重新登录？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要。新设备属于未受信环境，系统会要求重新完成身份验证，并可能追加一次新设备检测。建议在换机前先在旧设备上确认已开启二次验证，换机后及时移除旧设备的登录记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么提示登录环境异常？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见诱因包括网络反复切换、使用加速或代理工具、系统时间与网络时间偏差过大、以及短时间内多设备尝试登录。关闭代理并连接稳定网络后重试，通常即可恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第三方授权会泄露哪些信息？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>授权页会明确列示可获取的信息项，通常包括账号标识与基础资料。授权前请逐条核对，对于索取通讯录、精确位置等与使用场景无关的权限，应取消授权并从官方入口重新登录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">账号被异地登录应该如何处置？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>立即修改密码并退出全部设备的登录状态，开启二次验证，检查第三方授权列表并撤销可疑连接。若出现内容被删除或发布异常，可在安全中心提交申诉并保留操作时间记录。</p></div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center">
+        <button class="btn btn-primary" id="likeBtn" aria-pressed="false">有用 <span id="likeCount">128</span></button>
+        <button class="btn btn-ghost" id="reportBtn">反馈登录问题</button>
+        <span style="font-size:.88rem;color:var(--ink-3)">你的反馈会帮助完善抖音短火山登录指引内容。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">最新动态</span>
+      <h2>抖音短火山登录相关资讯更新</h2>
+      <p class="lead">本栏目整理与登录体验、安全策略、授权规范有关的近期更新说明，帮助你了解规则变化对日常登录的影响。</p>
+      <div class="news-list" style="margin-top:1.6rem">
+        <article class="news-item">
+          <span class="news-date">12-01</span>
+          <div>
+            <h3>新设备首次登录检测策略调整</h3>
+            <p>更换设备后的首次抖音短火山登录将默认触发一次环境核验，核验通过后可在一段时间内保持免重复验证。</p>
+          </div>
+          <span class="news-tag">安全策略</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11-26</span>
+          <div>
+            <h3>授权页权限说明文案优化</h3>
+            <p>第三方授权页面的信息采集范围说明更加细化，用户可在确认前清晰查看每一项权限的用途描述。</p>
+          </div>
+          <span class="news-tag">授权规范</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11-18</span>
+          <div>
+            <h3>语音验证通道覆盖范围扩大</h3>
+            <p>短信通道繁忙时的语音验证备选方案已扩大覆盖，更多号码段可正常接听验证码播报。</p>
+          </div>
+          <span class="news-tag">体验优化</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11-09</span>
+          <div>
+            <h3>设备登录列表展示维度增加</h3>
+            <p>安全中心新增登录方式标签，可区分短信验证、第三方授权与扫码登录，便于快速识别异常记录。</p>
+          </div>
+          <span class="news-tag">功能更新</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">10-30</span>
+          <div>
+            <h3>异常环境判定规则细化</h3>
+            <p>对网络频繁切换与系统时间偏差的判定阈值进行调整，减少正常用户在弱网环境下被误拦的情况。</p>
+          </div>
+          <span class="news-tag">风控调整</span>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>抖音短火山登录说明中心</h4>
+        <p style="font-size:.92rem">聚焦抖音短火山登录入口指引、授权验证、账号安全与异常排查，为创作者与普通用户提供可操作的登录参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">登录概览</a></li>
+          <li><a href="#channels">登录渠道</a></li>
+          <li><a href="#security">安全验证</a></li>
+          <li><a href="#guide">操作指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">异常处理对照</a></li>
+          <li><a href="#news">资讯更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全提示</h4>
+        <ul>
+          <li><a href="#security">二次验证设置</a></li>
+          <li><a href="#security">授权应用管理</a></li>
+          <li><a href="#channels">识别可疑入口</a></li>
+          <li><a href="#faq">账号保护建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抖音短火山登录说明中心 · 内容仅供登录指引参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.channel'));
+  var searchInput = document.getElementById('channelSearch');
+  var hint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.getAttribute('data-cat') === activeFilter);
+      var text = (card.textContent + ' ' + card.getAttribute('data-kw')).toLowerCase();
+      var kwOk = (!q) || text.indexOf(q) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+    hint.textContent = '当前显示 ' + shown + ' / ' + cards.length + ' 项登录方式' + (q ? '，关键词：“' + searchInput.value.trim() + '”' : '。');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞计数 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '感谢反馈，已记为有用' : '已取消标记');
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favText.textContent = on ? '收藏这份安全清单' : '已收藏安全清单';
+    toast(on ? '已取消收藏' : '已收藏，可在稍后查看安全清单');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){ fallback(); toast('链接已复制到剪贴板'); });
+    } else { fallback(); toast('链接已复制到剪贴板'); }
+  });
+
+  /* 举报 / 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = '已收到反馈，安全团队将在 24 小时内核对登录异常信息。';
+    if(window.confirm('是否提交当前抖音短火山登录问题反馈？我们会记录设备与时间信息用于排查。')){
+      toast(msg);
+    } else {
+      toast('已取消提交');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
