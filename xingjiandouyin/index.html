@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行简抖音网红_短视频达人孵化_抖音内容创作</title>
+<meta name="description" content="行简抖音网红专注短视频内容策划与达人孵化，提供账号定位、脚本创作、拍摄剪辑、直播运营与品牌合作服务，助力行简抖音网红成长。">
+<meta name="keywords" content="行简抖音网红,短视频达人孵化,抖音内容创作,账号运营,直播带货">
+<meta name="author" content="行简抖音网红">
+<meta property="og:title" content="行简抖音网红_短视频达人孵化_抖音内容创作">
+<meta property="og:description" content="行简抖音网红专注短视频内容策划与达人孵化，提供账号定位、脚本创作、拍摄剪辑、直播运营与品牌合作服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xingjian-douyin.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "行简抖音网红",
+  "url": "https://www.xingjian-douyin.cn/",
+  "description": "行简抖音网红是专注短视频内容策划、达人孵化与直播运营的短视频创作者服务平台。",
+  "foundingDate": "2019-06-18",
+  "areaServed": "中国",
+  "knowsAbout": ["行简抖音网红", "短视频达人孵化", "抖音内容创作", "直播运营"],
+  "sameAs": ["https://www.douyin.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#123a8a;
+  --brand-soft:#e8f1ff;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0e9;
+  --ink:#1a2233;
+  --ink-2:#4a5568;
+  --line:#dde5f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(20,40,90,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:1.75rem}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#33d6c4);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-deep);font-weight:700;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem}
+  .header-bar{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(120% 120% at 85% 0%,#dceaff 0%,rgba(246,249,255,0) 60%),linear-gradient(180deg,#eef5ff,#f6f9ff);
+  padding:3rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b8431d;font-weight:700;
+  font-size:.82rem;padding:.3rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);color:var(--brand-deep)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  border-radius:12px;padding:.7rem 1.3rem;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  display:inline-block;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.85rem 1rem;font-size:.9rem;color:var(--ink-2)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.tag-line{color:var(--accent);font-weight:800;letter-spacing:1px;font-size:.85rem;text-transform:uppercase}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.cols-3,.cols-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.cols-3,.cols-4,.cols-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 10px rgba(20,40,90,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8f7}
+.card h3{color:var(--brand-deep);font-size:1.06rem}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:.4rem}
+.chip{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .6rem;margin-right:.35rem;
+}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-input{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:700;color:var(--ink-2);
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.6rem 0}
+
+/* post cards */
+.post-list{display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr)}
+@media (max-width:800px){.post-list{grid-template-columns:1fr}}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/9;object-fit:cover}
+.post-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.post-body p{font-size:.92rem;color:var(--ink-2)}
+.post-meta{font-size:.8rem;color:#718096;margin-bottom:.5rem}
+.post-actions{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.83rem;font-weight:700;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8431d}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act-detail{
+  width:100%;margin-top:.6rem;padding:.75rem .85rem;border-radius:12px;
+  background:#f4f8ff;border:1px solid var(--line);font-size:.88rem;color:var(--ink-2);
+  display:none;
+}
+.act-detail.open{display:block}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.fact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.fact-list li::before{content:"✓";color:var(--brand);font-weight:900}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.9rem 1.1rem;
+}
+.timeline time{font-weight:800;color:var(--brand-deep);font-size:.9rem}
+.timeline p{margin:.35rem 0 0;font-size:.94rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .mark{color:var(--accent);font-weight:900}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#22c1a8);
+  color:#fff;border-radius:22px;padding:2.2rem;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#e3edff;max-width:42rem;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.cta .btn-ghost{background:transparent;border-color:#fff;color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* footer */
+footer{background:#0f1626;color:#c3cee0;padding:2.6rem 0 1.4rem;margin-top:3rem}
+footer h3{color:#fff;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer a{color:#c3cee0}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.copy{border-top:1px solid #222c40;margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8b98ad}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1a2233;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 8px 22px rgba(31,111,235,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="行简抖音网红 首页">
+      <span class="logo-mark" aria-hidden="true">简</span>
+      行简抖音网红
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">孵化服务</a></li>
+        <li><a href="#works">精选内容</a></li>
+        <li><a href="#talents">达人矩阵</a></li>
+        <li><a href="#process">成长路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">行简抖音网红 · 短视频内容与达人孵化</span>
+        <h1>行简抖音网红：让每一条短视频，都成为可被看见的个人品牌</h1>
+        <p class="lead">行简抖音网红是一支专注短视频内容策划与达人孵化的创作团队。我们以账号定位为起点，以真实生活为素材，通过脚本设计、镜头语言、剪辑节奏与直播运营的完整链路，帮助创作者在抖音平台建立稳定的表达方式与长期观众关系。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看孵化服务</a>
+          <a class="btn btn-ghost" href="#works">浏览精选内容</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>420+</strong><span>已服务创作者</span></div>
+          <div><strong>1.8 亿</strong><span>累计内容播放</span></div>
+          <div><strong>36 个</strong><span>垂直内容方向</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="行简抖音网红内容创作团队正在拍摄短视频场景" width="900" height="563" loading="eager">
+        <figcaption>行简抖音网红实景拍摄现场：从选题会到分镜表，再到现场执行，每一步都为内容服务。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">About</span>
+        <h2>关于行简抖音网红</h2>
+        <p>行简抖音网红相信，短视频的核心不是技巧堆叠，而是持续而诚实的表达。我们把「专业」拆解成可执行的日常动作：一周一次的选题会、逐条复盘的数据表、可复用的拍摄清单，以及长期稳定的更新节奏。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>从「拍什么」到「为什么拍」</h3>
+          <p>许多创作者卡在第一步：不知道拍什么。行简抖音网红用一套轻量的定位方法，把模糊的兴趣变成清晰的内容赛道。我们会一起梳理创作者的职业背景、生活场景、表达习惯和可复用资源，找出能长期输出的核心主题。</p>
+          <p>定位确定后，进入内容生产。行简抖音网红不追求一次爆红，而关注「稳定命中」。我们会为每位创作者建立选题库与话术库，把日常灵感沉淀为可检索的资产，让每一次开机都有依据。</p>
+          <p>在运营端，行简抖音网红为创作者提供数据复盘、评论区维护与直播跟进，帮助账号把流量转化为稳定的关注与信任。</p>
+          <ul class="fact-list">
+            <li>一周两次选题会，实时校准内容方向</li>
+            <li>每条内容配备分镜与拍摄清单，减少无效返工</li>
+            <li>以完播率、互动率、涨粉效率三项指标驱动迭代</li>
+            <li>创作者专属成长档案，按月输出复盘建议</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="行简抖音网红创作者在灯光设备下进行短视频拍摄" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Services</span>
+        <h2>行简抖音网红孵化服务</h2>
+        <p>围绕创作者成长的全链路，行简抖音网红提供六大板块服务，可按阶段自由组合，也可整体托管。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="chip">01</span>
+          <h3>账号定位与赛道诊断</h3>
+          <p>梳理创作者的表达优势与资源，结合平台内容生态，确定可持续更新的内容方向与人设边界。</p>
+        </article>
+        <article class="card">
+          <span class="chip">02</span>
+          <h3>选题策划与脚本创作</h3>
+          <p>建立选题库与话术库，输出前 3 秒钩子、中段结构与结尾引导，让内容既有信息量也有节奏感。</p>
+        </article>
+        <article class="card">
+          <span class="chip">03</span>
+          <h3>拍摄执行与场景搭建</h3>
+          <p>提供机位、灯光、收音与场景搭建建议，适配居家、户外、店铺、工作室等多种拍摄环境。</p>
+        </article>
+        <article class="card">
+          <span class="chip">04</span>
+          <h3>剪辑节奏与包装设计</h3>
+          <p>研究字幕密度、BGM 情绪与转场频率，让内容在移动端小屏环境下依然清晰、流畅、有记忆点。</p>
+        </article>
+        <article class="card">
+          <span class="chip">05</span>
+          <h3>直播运营与货盘管理</h3>
+          <p>从直播预告、互动脚本到讲解节奏与货盘组合，帮助创作者把内容影响力转化为直播间信任。</p>
+        </article>
+        <article class="card">
+          <span class="chip">06</span>
+          <h3>品牌合作与内容共创</h3>
+          <p>对接品牌需求，完成 brief 解读、创意提案与拍摄落地，让商业内容同样具备可看性和真实感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Content</span>
+        <h2>行简抖音网红精选内容</h2>
+        <p>以下内容来自行简抖音网红孵化项目的真实选题方向。你可以使用下方筛选与搜索，按内容类型快速定位感兴趣的方向。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="内容筛选">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索选题关键词，如：探店、好物、口播…" aria-label="搜索内容">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="life" aria-pressed="false">生活方式</button>
+        <button class="filter-btn" data-filter="food" aria-pressed="false">美食探店</button>
+        <button class="filter-btn" data-filter="goods" aria-pressed="false">好物分享</button>
+        <button class="filter-btn" data-filter="talk" aria-pressed="false">知识口播</button>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的内容，试试换个关键词或切换分类。</p>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-cat="food" data-keys="美食 探店 城市 烟火气 夜宵">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="行简抖音网红美食探店系列中的街边小吃摊位画面" width="700" height="394" loading="lazy">
+          <div class="post-body">
+            <p class="post-meta">美食探店 · 2026-11-28</p>
+            <h3>一条街吃三家：探店短视频的节奏感怎么练</h3>
+            <p>行简抖音网红探店栏目用一个镜头讲清楚一家店的招牌菜与特色。探店内容的关键不是菜品数量，而是让观众在三秒内知道「为什么值得去」。</p>
+            <div class="post-actions">
+              <button class="act like" data-count="128" aria-pressed="false">👍 赞 <span>128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-url="#works">🔗 复制链接</button>
+              <button class="act more" aria-expanded="false">展开详情</button>
+            </div>
+            <div class="act-detail">探店的叙事结构建议采用「入口氛围—招牌单品—性价比结论」三段式。拍摄时先固定环境镜头，再进入手部特写，最后补一条口播结论，剪辑时保留两秒静默让观众消化信息。</div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="goods" data-keys="好物 分享 体验 测评 居家">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=70" alt="行简抖音网红好物分享栏目正在拍摄桌面测评场景" width="700" height="394" loading="lazy">
+          <div class="post-body">
+            <p class="post-meta">好物分享 · 2026-11-20</p>
+            <h3>好物分享不尬吹：行简抖音网红的测评三原则</h3>
+            <p>好物分享最怕悬浮。行简抖音网红要求创作者必须真实使用满七天，再决定是否上镜。真实的使用痕迹，比任何形容词都更有说服力。</p>
+            <div class="post-actions">
+              <button class="act like" data-count="96" aria-pressed="false">👍 赞 <span>96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-url="#works">🔗 复制链接</button>
+              <button class="act more" aria-expanded="false">展开详情</button>
+            </div>
+            <div class="act-detail">测评三原则：一是先说缺点再说优点，建立可信度；二是给出明确使用场景，而不是泛泛而谈；三是镜头贴近真实生活，例如厨房台面、书桌角落或通勤包内。</div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="talk" data-keys="知识 口播 观点 职场 表达">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=700&q=70" alt="行简抖音网红知识口播栏目创作者面对镜头录制观点短视频" width="700" height="394" loading="lazy">
+          <div class="post-body">
+            <p class="post-meta">知识口播 · 2026-11-12</p>
+            <h3>口播账号的开场三秒：从结论开始讲</h3>
+            <p>知识口播常见的失误是铺垫太久。行简抖音网红的内容规范要求：第一句就给结论，第二句给理由，第三句告诉观众看完能获得什么。</p>
+            <div class="post-actions">
+              <button class="act like" data-count="204" aria-pressed="false">👍 赞 <span>204</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-url="#works">🔗 复制链接</button>
+              <button class="act more" aria-expanded="false">展开详情</button>
+            </div>
+            <div class="act-detail">口播的表达节奏建议控制在每分钟 260 到 300 字，句子短、停顿明确。字幕不要整屏铺满，重点词放大，其余保持轻量，观众才能同时「听清」和「看清」。</div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="life" data-keys="生活方式 日常 通勤 独居 记录">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="行简抖音网红生活方式栏目记录创作者一天的日常片段" width="700" height="394" loading="lazy">
+          <div class="post-body">
+            <p class="post-meta">生活方式 · 2026-11-04</p>
+            <h3>把普通的一天，剪成有起伏的三分钟</h3>
+            <p>生活方式内容最打动人的，是细节的真实。行简抖音网红会用「一个小目标 + 一次小意外 + 一句小感悟」的结构，把平常的一天讲出起承转合。</p>
+            <div class="post-actions">
+              <button class="act like" data-count="157" aria-pressed="false">👍 赞 <span>157</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-url="#works">🔗 复制链接</button>
+              <button class="act more" aria-expanded="false">展开详情</button>
+            </div>
+            <div class="act-detail">记录类内容不必追求设备，手机足够。建议每天固定三个时点拍摄：出门前、场景中、回到家。剪辑时用环境声做过渡，比配乐更能营造生活的质感。</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="talents">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Talents</span>
+        <h2>行简抖音网红达人矩阵</h2>
+        <p>行简抖音网红的达人矩阵覆盖生活方式、美食探店、好物分享与知识口播四个方向，形成了互相补充的内容生态。</p>
+      </div>
+      <div class="grid cols-4">
+        <article class="card">
+          <h3>林见川</h3>
+          <p><span class="chip">生活方式</span></p>
+          <p>以城市通勤与独居日常为线索，记录真实的生活切片，擅长用慢节奏镜头表达情绪。</p>
+        </article>
+        <article class="card">
+          <h3>苏晚棠</h3>
+          <p><span class="chip">美食探店</span></p>
+          <p>专注街巷小吃与地方风味，探店内容强调性价比与真实体验，评论区互动活跃。</p>
+        </article>
+        <article class="card">
+          <h3>陈知远</h3>
+          <p><span class="chip">好物分享</span></p>
+          <p>坚持长期使用后再做推荐，测评内容以场景化演示为主，退货率控制在较低水平。</p>
+        </article>
+        <article class="card">
+          <h3>何以安</h3>
+          <p><span class="chip">知识口播</span></p>
+          <p>以职场沟通与表达为选题核心，口播节奏干净，单条内容平均完播率表现稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Process</span>
+        <h2>行简抖音网红成长路径</h2>
+        <p>从初次沟通到稳定更新，行简抖音网红用四个阶段帮助创作者走完从零到一的完整过程。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>第 1 阶段 · 诊断与定位</time>
+          <p>一对一沟通，梳理创作者的资源、兴趣与表达习惯，输出账号定位说明与首月选题方向。</p>
+        </li>
+        <li>
+          <time>第 2 阶段 · 试拍与校准</time>
+          <p>完成 6 至 8 条样片拍摄，通过数据反馈校准选题、时长与呈现方式，确定可复用的内容模板。</p>
+        </li>
+        <li>
+          <time>第 3 阶段 · 稳定更新</time>
+          <p>进入固定更新节奏，行简抖音网红提供选题、脚本与剪辑支持，创作者专注表达与拍摄。</p>
+        </li>
+        <li>
+          <time>第 4 阶段 · 商业与直播</time>
+          <p>在内容基础稳定后，逐步引入品牌合作与直播场景，形成内容—信任—转化的完整链路。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于行简抖音网红的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">零粉丝也能加入行简抖音网红吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。行简抖音网红的孵化服务面向从零开始的创作者，重点在于帮助你把可持续输出的内容方向确定下来。前期我们更关注内容完整度与更新节奏，而不是粉丝数字。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">需要自己准备拍摄设备吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">手机加一支领夹麦克风已经能满足大部分口播与生活记录需求。行简抖音网红会根据内容类型给出设备建议，避免不必要的采购，把预算留给内容本身。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">一条短视频通常需要多长制作时间？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">在熟悉流程后，单条六十秒以内的内容通常需要一至两天，包括选题、脚本、拍摄与剪辑。行简抖音网红提供可复用的拍摄清单与剪辑模板，能明显缩短前期消耗。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">品牌合作和内容真实性如何平衡？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">行简抖音网红坚持三条底线：不推荐未使用的产品，不夸大功效，不回避缺点。商业内容同样需要信息价值，这样账号与品牌的信任才能同时沉淀下来。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">合作模式与周期是怎样的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">常见合作周期为三个月，包含定位、试拍、稳定更新与阶段复盘。也可以按单项服务组合，例如只做脚本与剪辑支持，或只做直播运营陪跑。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>和行简抖音网红一起，开始你的第一条作品</h2>
+        <p>告诉我们你的职业背景、日常可拍摄的时间与想表达的内容方向，行简抖音网红会在两个工作日内给出定位建议与内容排期草案。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#top">预约定位沟通</a>
+          <a class="btn btn-ghost" href="#services">了解服务细节</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>行简抖音网红</h3>
+        <p>专注短视频内容策划与达人孵化的创作者服务平台，帮助个人与品牌在抖音建立长期稳定的表达方式。</p>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#services">账号定位与诊断</a></li>
+          <li><a href="#services">选题与脚本创作</a></li>
+          <li><a href="#services">拍摄剪辑支持</a></li>
+          <li><a href="#services">直播运营陪跑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#works">生活方式</a></li>
+          <li><a href="#works">美食探店</a></li>
+          <li><a href="#works">好物分享</a></li>
+          <li><a href="#works">知识口播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#talents">达人矩阵</a></li>
+          <li><a href="#process">成长路径</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 行简抖音网红 · 短视频内容创作与达人孵化平台 · 页面信息更新于 2026 年 12 月</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索与分类筛选
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var keys = (p.getAttribute('data-keys') || '') + ' ' + p.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (!q) || keys.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentCat = btn.getAttribute('data-filter');
+      applyFilter();
+      showToast('已切换到「' + btn.textContent + '」');
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞、收藏、复制、详情
+  document.getElementById('postList').addEventListener('click', function(e){
+    var btn = e.target.closest('button.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到行简抖音网红专题' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + btn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('内容链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+
+    if(btn.classList.contains('more')){
+      var box = btn.closest('.post-body').querySelector('.act-detail');
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.querySelector('.mark').textContent = open ? '−' : '+';
+    });
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
